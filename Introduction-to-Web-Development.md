@@ -77,14 +77,14 @@
 |6.R|[Interactive jQuery Reference Table](https://popcode.org/?snapshot=65f0080f-9311-4a1a-9e9f-8c5ca1d9feed): This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|N/A|15|
 ----
 
-## Unit 7: Professional Skills
+## Unit 7: Introduction to JavaScript
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |7.1|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300): Use your JQuery knowledge to make this profile preview screen work. You'll need to utilize inputs, variables, and event handlers.|To Be Developed|15|
-|7.1|[Mad Libs Variable Practice](https://popcode.org/?snapshot=4cc13922-750d-428d-a727-f22f4bbc2bfc) | This Popcode activity allows students to practice assigning values to variables.|To Be Developed|15|
+|7.1|[Mad Libs Variable Practice](https://popcode.org/?snapshot=4cc13922-750d-428d-a727-f22f4bbc2bfc): This Popcode activity allows students to practice assigning values to variables.|To Be Developed|15|
 |7.3|[Calculate the Area Activity](https://popcode.org/?snapshot=2da57873-2632-4fe5-baf1-7bcae4cafb5a): In this activity, students will use variables and operators to calculate the area of different shapes.|To Be Developed|15|
-|7.3|[Variables and Operators Treaure Hunt Practice](https://popcode.org/?gist=6007b0026ce0a1a7bae64e148f4e9d09)|Buld an awesome treasure hunting game using your knowledge of variables and operators! Get the high score by clicking on all of the treasures and none of the bombs!|To Be Developed|15|
-|7.4|[Inputs Calculator](https://popcode.org/?snapshot=fb4d1626-0d3d-48ed-a94f-7b1b0d8b8a9e) | Practice input.val() and operators while creating this basic calculator.|To Be Developed|15|
+|7.3|[Variables and Operators Treaure Hunt Practice](https://popcode.org/?gist=6007b0026ce0a1a7bae64e148f4e9d09): Buld an awesome treasure hunting game using your knowledge of variables and operators! Get the high score by clicking on all of the treasures and none of the bombs!|To Be Developed|15|
+|7.4|[Inputs Calculator](https://popcode.org/?snapshot=fb4d1626-0d3d-48ed-a94f-7b1b0d8b8a9e): Practice input.val() and operators while creating this basic calculator.|To Be Developed|15|
 |7.4|[.val() Review](https://docs.google.com/presentation/d/17gFaCw6jeNCilowu0NyooliHZmIL6Dku8mMs-mQLoD8/edit#slide=id.g7d1c9313df_0_0): If your students struggled with the Unit 7.4 lesson (on retrieving and using a user's input) check out this review lesson|To Be Developed|15|
 |7.4|[Input Drills](https://megknoll.github.io/codenation19/input-drills/)|- 5 mini assignments that get progressively harder as you go through. Meant to be a repetitive review (so students start with #1 and see how far they can get by end of class|[Input Drill Solution](https://megknoll.github.io/codenation19/input-drills/)|20|
 |7.5|[jQuery Fun House](https://docs.google.com/presentation/d/17LMUtvZRFerKEiwlp7etAliCn3-7ZcsxR8sjIGmrZq4/edit#slide=id.g1b32623398_0_0): This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() and .append to complete this project.|To Be Developed|15|
