@@ -68,11 +68,12 @@
 |6.3|[Color the Boxes](https://popcode.org/?snapshot=fc8bf1c3-6635-40ad-94ab-887cb7ae3538): Using jQuery .CSS, color the even and odd boxes any color that you want.|N/A|15|
 |6.4|[Angry Birds Query Activity](https://popcode.org/?snapshot=142d4945-ebe1-4df5-9125-7bee71219096): In this activity, students will use only jQuery to manipulate the page.|To Be Developed|30|
 |6.4|[jQuery Button Game](https://popcode.org/?snapshot=e2165183-a406-46b1-ab2b-6a2b17952407): Students will create a fun logic game. Students play a brain teaser game, then use jQuery to add new game components. |To Be Developed|15|
-|6.4|[Streetfighter Ryu Activity](https://popcode.org/?snapshot=6169c1ae-a8a4-425f-9f3d-4d3fd5ed83e4) | Students use jQuery event handlers to build a simple streetfighter game! |[Street Fighter Solution](http://isvictorious.github.io/jquery-streetfighter/)|15|
+|6.4|[Streetfighter Ryu Activity](https://popcode.org/?snapshot=6169c1ae-a8a4-425f-9f3d-4d3fd5ed83e4): Students use jQuery event handlers to build a simple streetfighter game! |[Street Fighter Solution](http://isvictorious.github.io/jquery-streetfighter/)|15|
 |6.4|[Code Nation Shoes](https://popcode.org/?snapshot=21d33bef-4879-4cac-a60c-883e72661f40): Recreate the effects found on the Adidas example using jQuery. Instead of changing images after every jQuery event we will be swapping the background-color|To be developed|15|
 |6.P|[jQuery Shopping Page exercise](https://docs.google.com/presentation/d/1EQmlOOWRYIxdO0Ofi_TSugFOk1WkVvX0EKYBlzQT_bw/edit#slide=id.g13d3e2dd71_0_5): Students use jQuery to create their own online shop|[Shopping Cart Solution](https://popcode.org/?snapshot=14f1833a-6bff-4cbd-82b8-86d0cd761bdc)|45|
 |6.P|[Simpson jQuery project for Extra Practice](https://docs.google.com/presentation/d/1Sb_NK1P2NxphWXwc3glcTY0f6Ee0O_gOfnGBgcMvk9k/edit#slide=id.g193894fb05_0_177): Students will add functionality to their previously designed Simpsons webpage| To Be Developed|45|
-|6.P|[Mario Mini JQuery Activity]https://popcode.org/?snapshot=d4d0c296-7847-4261-ad5f-c44d51398e4b): Students use jQuery to build a simple Mario game.| [Mario Solution](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)|45|
+|6.P|[Mario Mini JQuery Activity](https://popcode.org/?snapshot=d4d0c296-7847-4261-ad5f-c44d51398e4b): Students use jQuery to build a simple Mario game.| [Mario Solution](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)|45|
+|6.P|[Pizzeria Project](https://docs.google.com/presentation/d/1_G7KbZGlX1JZkxnYAt7kKJLHMb2EqStCLn2ctrrsE7c/edit#slide=id.g24adb3ed94_0_1) | Using your knowledge of jQuery, you will create an interactive website for a pizzeria.| To be developed|45X2|
 |6.R|[Interactive jQuery Reference Table](https://popcode.org/?snapshot=65f0080f-9311-4a1a-9e9f-8c5ca1d9feed): This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|N/A|15|
 ----
 
@@ -81,8 +82,7 @@
 
 
 | [jQuery Fun House](https://docs.google.com/presentation/d/17LMUtvZRFerKEiwlp7etAliCn3-7ZcsxR8sjIGmrZq4/edit#slide=id.g1b32623398_0_0) | This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() to complete this project.|
-| [Pizzeria Project](https://docs.google.com/presentation/d/1_G7KbZGlX1JZkxnYAt7kKJLHMb2EqStCLn2ctrrsE7c/edit#slide=id.g24adb3ed94_0_1) | Using your knowledge of jQuery, you will create an interactive website for a pizzeria.|
-|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300)| Use your JQuery knowledge to make  this profile preview screen work. You'll need to utilize inputs, variables, and event handlers|
+|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300)| Use your JQuery knowledge to make this profile preview screen work. You'll need to utilize inputs, variables, and event handlers|
 ----
 
 
