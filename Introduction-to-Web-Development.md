@@ -32,7 +32,7 @@
 |3.4|[Simpson CSS Practice](https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g12ee5b58a7_0_5): Practice your CSS with the Simpsons.|To be developed|20|
 |3.P|[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0): This is an optional extension activity that can be used if students are not utilizing the Reference Table.|N/A|20|
 |3.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45|
-|3.R|Kahoot Unit 2](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.|N/A|15-20|
+|3.R|[Kahoot Unit 2](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.|N/A|15-20|
 |3.R|[Extended HTML and CSS review Kahoot!](https://create.kahoot.it/share/html-css-units-1-3-review/c846db3e-3381-42df-a92e-15bc0754ce7c): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|45|
 
 
