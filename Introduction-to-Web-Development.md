@@ -83,11 +83,80 @@
 |7.1|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300): Use your JQuery knowledge to make this profile preview screen work. You'll need to utilize inputs, variables, and event handlers.|To Be Developed|15|
 |7.1|[Mad Libs Variable Practice](https://popcode.org/?snapshot=4cc13922-750d-428d-a727-f22f4bbc2bfc): This Popcode activity allows students to practice assigning values to variables.|To Be Developed|15|
 |7.3|[Calculate the Area Activity](https://popcode.org/?snapshot=2da57873-2632-4fe5-baf1-7bcae4cafb5a): In this activity, students will use variables and operators to calculate the area of different shapes.|To Be Developed|15|
-|7.3|[Variables and Operators Treaure Hunt Practice](https://popcode.org/?gist=6007b0026ce0a1a7bae64e148f4e9d09): Buld an awesome treasure hunting game using your knowledge of variables and operators! Get the high score by clicking on all of the treasures and none of the bombs!|To Be Developed|15|
+|7.3|[Variables and Operators Treaure Quest Practice](https://popcode.org/?gist=6007b0026ce0a1a7bae64e148f4e9d09): Buld an awesome treasure hunting game using your knowledge of variables and operators! Get the high score by clicking on all of the treasures and none of the bombs!|To Be Developed|15|
 |7.4|[Inputs Calculator](https://popcode.org/?snapshot=fb4d1626-0d3d-48ed-a94f-7b1b0d8b8a9e): Practice input.val() and operators while creating this basic calculator.|To Be Developed|15|
 |7.4|[.val() Review](https://docs.google.com/presentation/d/17gFaCw6jeNCilowu0NyooliHZmIL6Dku8mMs-mQLoD8/edit#slide=id.g7d1c9313df_0_0): If your students struggled with the Unit 7.4 lesson (on retrieving and using a user's input) check out this review lesson|To Be Developed|15|
-|7.4|[Input Drills](https://megknoll.github.io/codenation19/input-drills/): 5 mini assignments that get progressively harder as you go through. Meant to be a repetitive review (so students start with #1 and see how far they can get by end of class|[Input Drill Solution](https://megknoll.github.io/codenation19/input-drills/)|20|
+|7.4|[Input Drills](https://megknoll.github.io/codenation19/input-drills/): 5 mini assignments that get progressively harder as you go through. Meant to be a repetitive review (so students start with #1 and see how far they can get by end of class|[Input Drill Solution](https://megknoll.github.io/codenation19/input-drills/)|45X2|
 |7.5|[jQuery Fun House](https://docs.google.com/presentation/d/17LMUtvZRFerKEiwlp7etAliCn3-7ZcsxR8sjIGmrZq4/edit#slide=id.g1b32623398_0_0): This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() and .append to complete this project.|To Be Developed|15|
 |7.5|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af): Use jQuery, Variables, String Concatenation, and .val() to help Carlton build a packing list.|To Be Developed|15|
 |7P|[jQuery Chat App](https://docs.google.com/presentation/d/1I5s91ET7EXU7oI27zJ_zZzbBMZkgg_QLE2cTPY8fvOw/edit#slide=id.g370dacb493_0_15): Students will review jQuery, .val(), and create a chat app.|To Be Developed|90|
+----
+## Unit 8: Conditionals
+|Alignment|Resource and Description|Solution|Minutes|
+|:-------|:-------|:-------|:-------|
+|8.1|[Cookie Clicker Game](https://popcode.org/?snapshot=7b4eaf93-ea0b-406c-8081-03b978b277c1): Use this cookie clicker game for some practice with event handling and conditionals.|[Cookie Clicker Solution](https://popcode.org/?snapshot=07de1436-feec-448b-8ded-486b92e5629f)|15|
+|8.2|[If/Else Code Modification Practice](https://popcode.org/?snapshot=87cae400-9c21-4309-98d4-e0711208561d): Use conditionals to check height|To Be Developed|15|
+|8.3|[The Login Page](https://popcode.org/?snapshot=2aa04be7-bce4-4d07-8956-37ae8b3edd60): Use conditionals to check login info|[Login Solution](https://popcode.org/?snapshot=4865856b-4e6a-48ce-b11c-c8bcd3ed6974)|15|
+|8.3|Tiny Quiz](https://popcode.org/?snapshot=7686fa2b-24df-4bda-84d7-b75aa7ba31d0): Using conditional update the code so the application checks whether the user enters a correct Code Nation city.|[Tiny Quiz Solution](https://popcode.org/?snapshot=6b36b0b5-e4aa-45b9-961d-11b2f1204c75)|15|
+----
+
+
+## Unit 9: Arrays and Loops
+
+|Resource|Description|
+|:-------|:-------|
+|9.2|[Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e) | Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) Note: Exercises written for forEach but can be modified.| [Simple Drills Solution](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)|45|
+
+----
+
+## Unit 11/Extension: Animations and Collisions
+
+|Resource|Description|
+|:-------|:-------|
+| [Mario Game](https://popcode.org/?gist=ca2437d274496930e6d2ed927f17e8b7) |Use keydown events to make the character move right and left and to react to a collision with another character (students will have to add in another character to the game board). Extra challenges would include: using a keydown event to make Mario jump, add a counter and have it increase by 1 every time Mario jumps, make the coin disappear when Mario jumps up and reappear when he lands.|
+| [Snake Game](https://docs.google.com/document/d/1oP5NZuaqvgvvVlcrYpEn2PTLRtKZDE3-bk5jjbsRcno/edit) | Potential alternative project that can be challenging yet rewarding. (includes lesson plans and solution code)|
+| [The Flying Bird](https://popcode.org/?gist=39b45639dec9f70c4f82c751bff6a82a) | The code here uses art from a popular mobile game. When the bird is clicked, the bird will flap its' wings. [Solution](https://popcode.org/?snapshot=d25b18a6-c138-4ae4-a7d3-8cab407cb3a6) |
+| [The Flying Bird 2](https://popcode.org/?gist=a6f4b9bfd0b42b494346ff15abb43ab6) | This takes Flying Bird to the next level. [Solution](https://popcode.org/?snapshot=c4be32bd-266f-455b-a1a8-38137807a82f)|
+| [setInterval Lesson](https://docs.google.com/presentation/d/1jWm8e4xggJsYvT_WWwmZa-nqSEJCvH63QGrmsy04h1s/edit#slide=id.gc63b2358e_0_0) | Coders will use setInterval to periodically execute functions|
+|[Introduction to Keydown](https://cdn.rawgit.com/jwang1919/a4336cab4f265193be02810734e9cfe9/raw/2718f499deb868f2443589648a8256ac3d7b78f5/index.html)| This site lists several exercises and drills about the keydown event. It uses a combination of keydown and conditional statements to make a login page, a dog comparing site and an etch a sketch toy.|
+
+
+
+
+
+## Non-internet Activities
+
+|Resource|Description|
+|:-------|:-------|
+|[Tech & Society Writing Prompts](https://docs.google.com/document/d/12LI8rWUpS_XMb0sZuLvCmKHRmuHUSPyhiE6vtesU7bs/edit?usp=sharing)| Tech & Society writing prompts, specifically for students who cannot do much coding practice at home and/or have limited access.|
+----
+
+## Games
+
+|Resource|Description|
+|:-------|:-------|
+| [Code Combat](https://codecombat.com/)| CodeCombat is a platform for students to learn computer science while playing through a real game.|
+| [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing)  | In this lesson the students are given type based games that will improve typing skills and speed.|
+| [Lightbot](http://lightbot.com/flash.html) | Program Lightbot to light up all of the blue squares!|
+| [Flexbox Froggy](https://flexboxfroggy.com/) | Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!|
+| [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) | A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.|
+| [Flexbox Defense](http://www.flexboxdefense.com/) | Write CSS code to move defense towers into place to attack against enemies!|
+| [Grasshopper](https://grasshopper.app/) | Grasshopper is the coding app for beginners. With fun, quick lessons on your phone, the app teaches adult learners to write real JavaScript.|
+----
+## Other
+
+|Resource|Description|
+|:-------|:-------|
+| For classes that use Chromebooks and can't access Developer Tools | use this [Javascript Console](https://repl.it/languages/javascript)|
+| [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)||
+| [Student Commitment Slides]( https://docs.google.com/presentation/d/15wMJugdHI0ErqdFXxmtaKvRDAu_xtI3rCjIoY9DaulE/edit#slide=id.g1177132f21_0_0) | Are you having a slump and struggling to get students motivated and excited to come to class? These slides may help.|
+| [Pseudocode Review](https://docs.google.com/presentation/d/10Sg5hQ7f7NOav7qX7UphBPTmY_neW_rZF1xCa1DbyDA/edit#slide=id.g4b2df5abe8_1_53) Quick reteach of pseudocode | how to do it and why it's helpful!|
+| [ Random Student Generator](https://studentpicker.herokuapp.com/index.html) | Use this tool to select a student at random to call on or have participate in class.|
+| [Field Trip (Pre and Post)](https://docs.google.com/presentation/d/1FboqRPul2SI5qQ9Yt6nwNmkpOz1LCPlXWK1Tw6bJ2xY/edit?usp=sharing) |Use these 10-15 minute activities before and after your field trip to make sure students are prepared for the trip and leave a good impression.|
+| [Field Trip Shark Tank Activity](https://docs.google.com/presentation/d/1Fb8VNED_kIR5PC5qnsMDDJp-VqxIIabrqhCxNFiBJe8/edit#slide=id.g44f806dbe7_0_119) | Need a fun activity for a Field Trip? Check out this activity based on the hit show, Shark Tank!|
+| [Googling 101](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/miscLessons/googling101) | In this one-day activity, the students will be taught how to optimize their search engine skills.|
+| [Commenting](https://docs.google.com/presentation/d/1s7hDP4IZSXYTwa2vAKLHgzXgZW0gDpCPHp6JK3nqczo/edit?usp=sharing) | In this project the students are asked to read and create comments meaningfully for HTML, CSS and JavaScript.|
+| [Bloom's Taxonomy Question Prompts](https://education.illinoisstate.edu/downloads/casei/5-02-Revised%20Blooms.pdf)|These question prompts help you script out CFUs at a variety of difficulty levels so that you can ask targeted questions to specific students or encourage higher ordered thinking among all your students!|
+| [Algorithms](https://docs.google.com/presentation/d/1e6-VRFrFIvtS12gBb86giq5UEnMfYKfhwyCukWNtK0Q/edit?ts=58745e9b#slide=id.g1a6addcc80_0_13) |Use Scratch to practice creating an algorithm.|
+| [Celebrating Cultural Heritage](https://sites.google.com/sfusd.edu/csplc/resources/cultural-heritage) |Resources around Hispanic, Native American, Black, Women, and LGBTQ folx in tech.|
 ----
