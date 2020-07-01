@@ -144,16 +144,9 @@
 
 |Resource|Description|
 |:-------|:-------|
-| For classes that use Chromebooks and can't access Developer Tools | use this [Javascript Console](https://repl.it/languages/javascript)|
 | [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)||
 | [Student Commitment Slides]( https://docs.google.com/presentation/d/15wMJugdHI0ErqdFXxmtaKvRDAu_xtI3rCjIoY9DaulE/edit#slide=id.g1177132f21_0_0) | Are you having a slump and struggling to get students motivated and excited to come to class? These slides may help.|
-| [Pseudocode Review](https://docs.google.com/presentation/d/10Sg5hQ7f7NOav7qX7UphBPTmY_neW_rZF1xCa1DbyDA/edit#slide=id.g4b2df5abe8_1_53) Quick reteach of pseudocode | how to do it and why it's helpful!|
-| [ Random Student Generator](https://studentpicker.herokuapp.com/index.html) | Use this tool to select a student at random to call on or have participate in class.|
 | [Field Trip (Pre and Post)](https://docs.google.com/presentation/d/1FboqRPul2SI5qQ9Yt6nwNmkpOz1LCPlXWK1Tw6bJ2xY/edit?usp=sharing) |Use these 10-15 minute activities before and after your field trip to make sure students are prepared for the trip and leave a good impression.|
 | [Field Trip Shark Tank Activity](https://docs.google.com/presentation/d/1Fb8VNED_kIR5PC5qnsMDDJp-VqxIIabrqhCxNFiBJe8/edit#slide=id.g44f806dbe7_0_119) | Need a fun activity for a Field Trip? Check out this activity based on the hit show, Shark Tank!|
-| [Googling 101](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/miscLessons/googling101) | In this one-day activity, the students will be taught how to optimize their search engine skills.|
-| [Commenting](https://docs.google.com/presentation/d/1s7hDP4IZSXYTwa2vAKLHgzXgZW0gDpCPHp6JK3nqczo/edit?usp=sharing) | In this project the students are asked to read and create comments meaningfully for HTML, CSS and JavaScript.|
-| [Bloom's Taxonomy Question Prompts](https://education.illinoisstate.edu/downloads/casei/5-02-Revised%20Blooms.pdf)|These question prompts help you script out CFUs at a variety of difficulty levels so that you can ask targeted questions to specific students or encourage higher ordered thinking among all your students!|
-| [Algorithms](https://docs.google.com/presentation/d/1e6-VRFrFIvtS12gBb86giq5UEnMfYKfhwyCukWNtK0Q/edit?ts=58745e9b#slide=id.g1a6addcc80_0_13) |Use Scratch to practice creating an algorithm.|
 | [Celebrating Cultural Heritage](https://sites.google.com/sfusd.edu/csplc/resources/cultural-heritage) |Resources around Hispanic, Native American, Black, Women, and LGBTQ folx in tech.|
 ----
