@@ -30,8 +30,8 @@
 |:-------|:-------|:-------|:-------|
 |3.1|[Cascading Style Sheet](https://wattenberger.com/blog/css-cascade): Resource to explain cascading style sheets.|N/A|45|
 |3.2|[Additional Class Attribute Slides](https://docs.google.com/presentation/d/1PbifBCwHdqhZss_s9U7VHuk1_0-hQzTh6iK6Fjy-HsA/edit#slide=id.g469abb61b3_0_0): Describe how to use classes using shapes and colors|N/A|7|
-|3.4|[NYC Landmark CSS Practice](https://popcode.org/?snapshot=c283ff3b-515b-4e73-a91f-9ca749a39732): Here is a list of tourist attractions around all of NYC’s 5 boroughs. Add classes for the attractions based on the borough. |To Be Developed|20|
-|3.P|[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0): This is an optional extension activity that can be used if students are not utilizing the Reference Table.|N/A|20|
+|3.4|[NYC Landmark CSS Practice](https://popcode.org/?snapshot=c283ff3b-515b-4e73-a91f-9ca749a39732): Here is a list of tourist attractions around all of NYC’s 5 boroughs. Add classes for the attractions based on the borough. |To Be Developed|15|
+|3.P|[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0): This is an optional extension activity that can be used if students are not utilizing the Reference Table.|N/A|10|
 |3.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45|
 |3.R|[Kahoot Unit 2](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.|N/A|15-20|
 |3.R|[Extended HTML and CSS review Kahoot!](https://create.kahoot.it/share/html-css-units-1-3-review/c846db3e-3381-42df-a92e-15bc0754ce7c): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|45|
