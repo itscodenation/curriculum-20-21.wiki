@@ -51,7 +51,7 @@
 |4.P|[Raging Kittens CSS Project](https://popcode.org/?gist=dee6ca1f925758c82d40ecc533a0046b): A friend has a new rock band called the Raging Kittens! They've started a website, but it looks pretty plain. Use your CSS skills to make this site look cooler!|N/A|45|
 |4.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45|
 |4.R|[HTML CSS Layout review Kahoot!](https://create.kahoot.it/details/code-nation-intro-review-html-css-layout/a18ea6ea-b3ff-4254-b389-f70b7c37eed0): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|15|
-|4.R|Layout and Positioning Review](https://docs.google.com/presentation/d/1KuRGR7iuyBTES-82Ylp2pQdpPT-DvKqBvWK0SXiGuqU/edit#slide=id.g5cc2c63adc_0_14): Here's a great review lesson that focuses on Flexbox and the Box model but allows students to practice everything they've learned until this point.|N/A|45|
+|4.R|[Layout and Positioning Review](https://docs.google.com/presentation/d/1KuRGR7iuyBTES-82Ylp2pQdpPT-DvKqBvWK0SXiGuqU/edit#slide=id.g5cc2c63adc_0_14): Here's a great review lesson that focuses on Flexbox and the Box model but allows students to practice everything they've learned until this point.|N/A|45|
 
 
 ----
