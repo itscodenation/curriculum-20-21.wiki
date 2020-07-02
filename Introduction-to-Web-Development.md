@@ -23,11 +23,11 @@
 |:-------|:-------|:-------|:-------|
 |2.1| [Khan Academy: basic Terminology](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro): Whole group to introduction to basic terminology|N/A|3|
 |2.2| [HTML Madlibs](https://popcode.org/?gist=d80474fba512f1125127ace3120834ae): This activity gives students a chance to practice filling in paragraph tags and then creates a fun story.|[HTML Madlibs Solution](https://popcode.org/?snapshot=e8e65a2e-3276-476d-b24d-42d978cd4f18)|15|
-|2.2| [Khan Academy: Intro to HTML](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro):  (13m video + 20m activities)|[N/A|33|
+|2.2| [Khan Academy: Intro to HTML](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro):  (13m video + 20m activities)|N/A|33|
 |2.2| [Popcode Lab](https://popcode.org/?snapshot=c33ecd0f-7c43-4538-9248-400dff17b5b8): Use basic tags to tell us about yourself|To be developed|30|
 |2.3| [Popcode Lab](https://popcode.org/?snapshot=cb1ea284-e50c-4641-b3f4-95debb8c13c3): You have been hired as a web developer by The New York Times. Help build out their HTML|To be developed|30|
 |2.4| [Popcode Lab](https://popcode.org/?snapshot=55438944-d7c8-4501-b85b-8824026d2c40): Create a web of a famous person you look up to.|To be developed|30|
-|2.4| [Khan Academy:More HTML](https://www.khanacademy.org/computing/computer-programming/html-css/html-tags-continued/p/html-links):  14m video + 15m activities)|[N/A|29|
+|2.4| [Khan Academy:More HTML](https://www.khanacademy.org/computing/computer-programming/html-css/html-tags-continued/p/html-links):  14m video + 15m activities)|N/A|29|
 |2.5| [Popcode Lab](https://popcode.org/?snapshot=bef890e5-0f73-446a-adb4-3cdb38dd871c): Use HTML to answer the question: "What is the impact of technology in the classroom?"|To be developed|30|
 |2.R| [Unit 1 Catch-Up](https://docs.google.com/presentation/d/1HJVVGv44_uGyyAg5z2lF5CnhI9igUSv25qgwysqmlio/edit?usp=sharing): Have a student starting late? need to catch them up? This is a great intro or review deck for Unit 1 HTML.|N/A|45|
 |2.R| [Code HS: Structuring Websites](https://codehs.com/library/course/1939/module/2818): In this unit, students learn about the language behind all websites: HTML. Students learn about several different HTML tags as well as the basic structure of a web page. Students use HTML to develop several of their own creative web pages.|N/A|45X11|
