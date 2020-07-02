@@ -161,7 +161,6 @@ You can assign students videos, quizzes, examples, and exercises to complete -- 
 CSS Select By Class Lesson
 |Section|What to Do|Materials|
 |:-------|:-------|:-------|
-
 |Do Now(5 min)|Paper based reflection question based on the lesson or recently covered topics. 
 *Ex. "Why might you want multiple elements on a page to be styled the same way? Name some similarities between students that are in the same class."*|Paper do now|
 |Opening (5 min)|Share and celebrate student progress (leader board, etc.).
