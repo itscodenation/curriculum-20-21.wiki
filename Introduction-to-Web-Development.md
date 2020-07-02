@@ -130,7 +130,7 @@
 
 |Resource and Description|
 |:-------|
-| [Code Combat](https://codecombat.com/)" CodeCombat is a platform for students to learn computer science while playing through a real game.|
+| [Code Combat](https://codecombat.com/): CodeCombat is a platform for students to learn computer science while playing through a real game.|
 | [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing): In this lesson, the students are given type based games that will improve typing skills and speed.|
 | [Lightbot](http://lightbot.com/flash.html): Program Lightbot to light up all of the blue squares!|
 | [Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|
