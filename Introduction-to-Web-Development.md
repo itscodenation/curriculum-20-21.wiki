@@ -46,8 +46,8 @@
 |3.2|[Additional Class Attribute Slides](https://docs.google.com/presentation/d/1PbifBCwHdqhZss_s9U7VHuk1_0-hQzTh6iK6Fjy-HsA/edit#slide=id.g469abb61b3_0_0): Describe how to use classes using shapes and colors|N/A|7|
 |3.3| [Codecademy: Learn CSS: Selectors and Visual Rules](https://www.codecademy.com/learn/learn-css/modules/learn-css-selectors-visual-rules): This section aligns closely with what students learn with Code Nation and also adds information about “ids” and the “!important” rule which are not discussed in this unit |N/A|45X5|
 |3.3|[NYC Landmark CSS Practice](https://popcode.org/?snapshot=c283ff3b-515b-4e73-a91f-9ca749a39732): Here is a list of tourist attractions around all of NYC’s 5 boroughs. Add classes for the attractions based on the borough. |To Be Developed|15|
-|3.3| [Codecademy:Learn CSS: Colors](https://www.codecademy.com/courses/learn-css/lessons/color/exercises/what-is-color?action=resume_content_item):This section reviews concepts about changing colors in CSS that students will be familiar with, while also delving into additional concepts not covered in class. |N/A|45X3|
-|3.4|[Codecademy: Typography](https://www.codecademy.com/courses/learn-css/lessons/css-typography/exercises/typography?action=resume_content_item):Reviews concepts that students have learned (mainly “font-family”) and also teaches new concepts such as “font-weight”|N/A|45X3|
+|3.3| [Codecademy: Learn CSS: Colors](https://www.codecademy.com/courses/learn-css/lessons/color/exercises/what-is-color?action=resume_content_item): This section reviews concepts about changing colors in CSS that students will be familiar with, while also delving into additional concepts not covered in class. |N/A|45X3|
+|3.4|[Codecademy: Typography](https://www.codecademy.com/courses/learn-css/lessons/css-typography/exercises/typography?action=resume_content_item): Reviews concepts that students have learned (mainly “font-family”) and also teaches new concepts such as “font-weight”|N/A|45X3|
 |3.P|[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0): This is an optional extension activity that can be used if students are not utilizing the Reference Table.|N/A|10|
 |3.P|[Dinner Menu](https://popcode.org/?snapshot=40e41782-3189-4706-9f5a-6cfeb4ffbc23): Use HTML and CSS to create a dinner menu|To be Developed|45|
 |3.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45X2|
@@ -216,7 +216,7 @@ CSS Select By Class Lesson
 [Codecademy](https://www.codecademy.com) Lesson Plan 
 Codecademy is an online educational platform that offers a wide catalog of coding courses. Code Nation students can benefit from creating their own free account and completing exercises in the Web Development career path. Codecademy lessons can be done independently by students on their own laptops.
 
-Just like a regular class day you should establish a consistent routine for Codecademy work days. Below is a suggested routine, but you can personalize/modify accordingly.
+Just like a regular class day you should establish a consistent routine for Codecademy workdays. Below is a suggested routine, but you can personalize/modify it accordingly.
 
 *NOTE: Codecademy PRO is a paid version of the site. Users can receive a short free trial of PRO, but you should instruct students NOT to click into any of the PRO activities or lessons
 
@@ -226,7 +226,7 @@ HTML Basics Lesson
 |Do Now (5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What is a web browser? Name some popular web browsers. What is HTML? How will you use HTML in Code Nation?"*|Paper do now|
 |Opening (5 min)|Share and celebrate student progress (leader board, etc.). Set expectations for Codecademy work time: **1.**Computers open, working the whole time **2.** Eyes on your own screen (unless you are asking for/giving help) **3**If you get stuck use your resources: reference table, google, ask a friend.*Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."* |Poster paper with Codecademy work time expectations|
 |Independent Practice (30 min)|[Codecademy Link](https://www.codecademy.com/learn/learn-html)Review computer expectations.Computer passing routine.Independent work time.|Computers and Headphones (?)|
-|Closing / Exit ticket(5 min)|Share and celebrate student progress.*Ex. "Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects? "*|NA|
+|Closing / Exit ticket(5 min)|Share and celebrate student progress.*Ex. "Turn and talk: What is one new skill you learned today? How will you apply it to your future projects? "*|NA|
 
 ### Khan Academy
 [Khan Academy](https://www.khanacademy.org/) Lesson Plan 
