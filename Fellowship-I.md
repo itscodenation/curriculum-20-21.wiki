@@ -6,39 +6,37 @@
 |:-------|
 |[Fellowship Course Reference Table](https://docs.google.com/document/d/1-EBT6UFUb2tX_NQGRf6XnQYJ_DEQJnnvgKCS0MU5DzQ/edit?usp=sharing): Code Nation's easy-to-use Reference Table is designed to help students find answers to their questions quickly during assignments or projects.|
 
-
-
-
 ## Unit 1: Portfolio
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|4.1| [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d): This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page|N/A|5|
-|4.1| [Codecademy: Box Model](https://www.codecademy.com/courses/learn-css/lessons/box-model-intro/exercises/box-model?action=resume_content_item): This section could serve as a review of the flexbox model taught in Code Nation lessons, while also going into more detail. |N/A|45X2|
-|4.2|[Simpson Layout Practice](https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g12ee5b58a7_0_5): Practice your CSS with the Simpsons.|[Simpson CSS Solution](https://popcode.org/?snapshot=c41c41e3-dc02-40e2-83ee-daaccf72c726)|20|
-|4.2| [Khan Academy: Layout](https://www.khanacademy.org/computing/computer-programming/html-css/css-layout-properties/pt/css-grouping-elements): (24m video + 30m activities) |N/A|54|
-|4.2| [Popcode Lab: Box Model](https://popcode.org/?snapshot=3ca19538-2950-4345-88e5-8c0a52122b71): Create a website about climate change |To be Devloped|30|
-|4.3|[Flexbox with Nested Divs example](https://popcode.org/?snapshot=c5799dbb-b4bd-400a-90c9-84b15f353fb3): Use this Popcode page to help illustrate how flexboxes/divs behave with multiple levels of nesting.|N/A|5|
-|4.3|[Flexbox Froggy](https://flexboxfroggy.com/): Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!|N/A|N/A|
-|4.3|[Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|N/A|N/A|
-|4.3|[Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies): A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.|N/A|N/A|
-|4.3|[Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email): This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [Popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).|N/A|N/A|
-|4.3|[Popcode Lab: Responsive Layout](https://popcode.org/?snapshot=203fdf77-0467-4917-acd1-7a45ee47eaa3): You have been hired to create a responsive website for an old social media account called MySpace. They want you to create a sample profile of a fake person.|To be developed|30|
-|4.P|[Raging Kittens CSS Project](https://popcode.org/?gist=dee6ca1f925758c82d40ecc533a0046b): A friend has a new rock band called the Raging Kittens! They've started a website, but it looks pretty plain. Use your CSS skills to make this site look cooler!|N/A|45|
-|4.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45|
-|4.R|[HTML CSS Layout review Kahoot!](https://create.kahoot.it/details/code-nation-intro-review-html-css-layout/a18ea6ea-b3ff-4254-b389-f70b7c37eed0): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|15|
-|4.R|[Layout and Positioning Review](https://docs.google.com/presentation/d/1KuRGR7iuyBTES-82Ylp2pQdpPT-DvKqBvWK0SXiGuqU/edit#slide=id.g5cc2c63adc_0_14): Here's a great review lesson that focuses on Flexbox and the Box model but allows students to practice everything they've learned until this point.|N/A|45|
-|4.R| [Code HS: Advanced HTML and CSS](https://codehs.com/library/course/1939/module/2821): This unit dives deeper into different things we can do with HTML and CSS. Students practice advanced topics in HTML and CSS, including visibility, image filtering, interaction, and animation, to develop more advanced web sites.|N/A|45X6|
-|4.R| [Popcode Lab: Layout Practice](https://popcode.org/?snapshot=ad3a180d-a171-4a73-b0cb-2e192730f2ad): Using what we've learned about box model and flexbox, make the "Questions" column look like the "Answers" column.|To be Developed|30|
-|4.Extension| [CSS Grid](https://www.codecademy.com/courses/learn-css/lessons/css-grid-i/exercises/grid-intro?action=resume_content_item): This section covers a concept-grid-not discussed in Code Nation lessons |N/A|30|
+|1.2| [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d): This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page|N/A|5|
+|1.2| [Codecademy: Box Model](https://www.codecademy.com/courses/learn-css/lessons/box-model-intro/exercises/box-model?action=resume_content_item): This section could serve as a review of the flexbox model taught in Code Nation lessons, while also going into more detail. |N/A|45X2|
+|1.2|[Simpson Layout Practice](https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g12ee5b58a7_0_5): Practice your CSS with the Simpsons.|[Simpson CSS Solution](https://popcode.org/?snapshot=c41c41e3-dc02-40e2-83ee-daaccf72c726)|20|
+|1.2| [Popcode Lab: Box Model](https://popcode.org/?snapshot=3ca19538-2950-4345-88e5-8c0a52122b71): Create a website about climate change |To be Devloped|30|
+|1.2|[Flexbox with Nested Divs example](https://popcode.org/?snapshot=c5799dbb-b4bd-400a-90c9-84b15f353fb3): Use this Popcode page to help illustrate how flexboxes/divs behave with multiple levels of nesting.|N/A|5|
+|1.2|[Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email): This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [Popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).|N/A|N/A|
+|1.2|[Popcode Lab: Responsive Layout](https://popcode.org/?snapshot=203fdf77-0467-4917-acd1-7a45ee47eaa3): You have been hired to create a responsive website for an old social media account called MySpace. They want you to create a sample profile of a fake person.|To be developed|30|
+|1.2||[YouTube Flexbox](https://popcode.org/?snapshot=e97cead4-ad79-4a27-9957-1d7b78dcd900): Fix YouTube's website with flexbox. ||To be developed|30|
+|1.P|[Raging Kittens CSS Project](https://popcode.org/?gist=dee6ca1f925758c82d40ecc533a0046b): A friend has a new rock band called the Raging Kittens! They've started a website, but it looks pretty plain. Use your CSS skills to make this site look cooler!|N/A|45|
+|1.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45|
+|1.R|[HTML CSS Layout review Kahoot!](https://create.kahoot.it/details/code-nation-intro-review-html-css-layout/a18ea6ea-b3ff-4254-b389-f70b7c37eed0): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|15|
+|1.R|[Layout and Positioning Review](https://docs.google.com/presentation/d/1KuRGR7iuyBTES-82Ylp2pQdpPT-DvKqBvWK0SXiGuqU/edit#slide=id.g5cc2c63adc_0_14): Here's a great review lesson that focuses on Flexbox and the Box model but allows students to practice everything they've learned until this point.|N/A|45|
+|1.R| [Code HS: Advanced HTML and CSS](https://codehs.com/library/course/1939/module/2821): This unit dives deeper into different things we can do with HTML and CSS. Students practice advanced topics in HTML and CSS, including visibility, image filtering, interaction, and animation, to develop more advanced web sites.|N/A|45X6|
+|1.R| [Popcode Lab: Layout Practice](https://popcode.org/?snapshot=ad3a180d-a171-4a73-b0cb-2e192730f2ad): Using what we've learned about box model and flexbox, make the "Questions" column look like the "Answers" column.|To be Developed|30|
+|1.Extension| [CSS Grid](https://www.codecademy.com/courses/learn-css/lessons/css-grid-i/exercises/grid-intro?action=resume_content_item): This section covers a concept-grid-not discussed in Code Nation lessons |N/A|30|
+----
+
+## Unit 0: Review Unit
+|0.2 |[Variable Kahoot](https://create.kahoot.it/details/02-2-scripted-salesforce-adv-class/5c93cb9e-013a-4da0-ae81-0d002db20d74) | Variable Practice Note: this uses `let` instead of `var`.|
 
 ----
 ## Unit 2: Rock, Paper, Scissors
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
+|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) | Use Variables, String Concatenation, and .val() to help Carlton build a packing list. |
 
-|6.1|[jQuery .hide/.show Practice](https://popcode.org/?snapshot=a0a94f78-23c0-4e13-951b-97bba2fc326a): Using jQuery, hide and show the red, blue, and green boxes when the buttons are clicked.|To be developed|5|
 |6.1|[jQuery .text Practice](https://popcode.org/?gist=dcd54514271d1d6f1fc81622c705d386): Using jQuery, change the text so that it is about you when the buttons are clicked|To be developed|5|
 |6.2| [Popcode Lab: jQuery](https://popcode.org/?snapshot=6c859024-6c97-4bd4-bdfc-f6e2ba104e82): You have been asked to create a webpage for a local deli in your neighborhood.|To be Developed|30|
 |6.3|[Colors jQuery .CSS Practice](https://popcode.org/?snapshot=c461914e-a51f-49e0-82d8-822b2bb3ca7b): Using the jQuery .css() action, paint the boxes with the colors in the rainbow.|To be developed|15|
@@ -56,7 +54,6 @@
 |6.P|[Pizzeria Project](https://docs.google.com/presentation/d/1_G7KbZGlX1JZkxnYAt7kKJLHMb2EqStCLn2ctrrsE7c/edit#slide=id.g24adb3ed94_0_1): Using your knowledge of jQuery, you will create an interactive website for a pizzeria.| To be developed|45X2|
 |6.P|[Unit 6 Review Lab: Online Report Card](https://popcode.org/?snapshot=25a852c5-2008-42c3-bb3c-a57c1ad9afd1): Using your knowledge of jQuery, create an Online Report Card.| To be developed|45|
 |6.R|[Interactive jQuery Reference Table](https://popcode.org/?snapshot=65f0080f-9311-4a1a-9e9f-8c5ca1d9feed): This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|N/A|15|
-
 |7.1|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300): Use your JQuery knowledge to make this profile preview screen work. You'll need to utilize inputs, variables, and event handlers.|To Be Developed|15|
 |7.1|[Mad Libs Variable Practice](https://popcode.org/?snapshot=4cc13922-750d-428d-a727-f22f4bbc2bfc): This Popcode activity allows students to practice assigning values to variables.|To Be Developed|15|
 |7.3|[Calculate the Area Activity](https://popcode.org/?snapshot=2da57873-2632-4fe5-baf1-7bcae4cafb5a): In this activity, students will use variables and operators to calculate the area of different shapes.|To Be Developed|15|
@@ -69,18 +66,20 @@
 |7.5|[Popcode Activity](https://popcode.org/?snapshot=498059ab-82bc-4a2f-b0ac-fe6c8acd1999): Use JavaScript to create a program that allows the user to fill in the blanks to create a story |To Be Developed|15|
 |7P|[jQuery Chat App](https://docs.google.com/presentation/d/1I5s91ET7EXU7oI27zJ_zZzbBMZkgg_QLE2cTPY8fvOw/edit#slide=id.g370dacb493_0_15): Students will review jQuery, .val(), and create a chat app.|To Be Developed|90|
 |7P|[Insta App](https://popcode.org/?snapshot=4e55751c-6a5f-4373-bdb5-31ca81b11101): Use JavaScript to build an Instagram app.|To Be Developed|90|
-|7.R|[Codecademy: Introduction to JavaScript](https://www.codecademy.com/courses/learn-javascript/lessons/introduction-to-javascript-deprecated/exercises/intro?action=resume_content_item): This lesson explains variables and string interpolation. Both of these topics are touched upon by Code Nation and Codecademy expands on the topic. |N/A|45X2|
-|8.1|[Cookie Clicker Game](https://popcode.org/?snapshot=7b4eaf93-ea0b-406c-8081-03b978b277c1): Use this cookie clicker game for some practice with event handling and conditionals.|[Cookie Clicker Solution](https://popcode.org/?snapshot=07de1436-feec-448b-8ded-486b92e5629f)|15|
-|8.2|[If/Else Code Modification Practice](https://popcode.org/?snapshot=87cae400-9c21-4309-98d4-e0711208561d): Use conditionals to check height|To Be Developed|15|
-|8.3|[The Login Page](https://popcode.org/?snapshot=2aa04be7-bce4-4d07-8956-37ae8b3edd60): Use conditionals to check login info|[Login Solution](https://popcode.org/?snapshot=4865856b-4e6a-48ce-b11c-c8bcd3ed6974)|15|
-|8.3|Tiny Quiz](https://popcode.org/?snapshot=7686fa2b-24df-4bda-84d7-b75aa7ba31d0): Using conditional update the code so the application checks whether the user enters a correct Code Nation city.|[Tiny Quiz Solution](https://popcode.org/?snapshot=6b36b0b5-e4aa-45b9-961d-11b2f1204c75)|15|
-|8.R|[Codecademy:Control Flow](https://www.codecademy.com/courses/learn-javascript/lessons/js-control-flow-deprecated-i/exercises/control-flow-intro?action=resume_content_item):This lesson covers conditionals taught by Code Nation such as if...else, and continues into switch statements.|N/A|45X2|
+|2.3|[Cookie Clicker Game](https://popcode.org/?snapshot=7b4eaf93-ea0b-406c-8081-03b978b277c1): Use this cookie clicker game for some practice with event handling and conditionals.|[Cookie Clicker Solution](https://popcode.org/?snapshot=07de1436-feec-448b-8ded-486b92e5629f)|15|
+|2.3|Tiny Quiz](https://popcode.org/?snapshot=7686fa2b-24df-4bda-84d7-b75aa7ba31d0): Using conditional update the code so the application checks whether the user enters a correct Code Nation city.|[Tiny Quiz Solution](https://popcode.org/?snapshot=6b36b0b5-e4aa-45b9-961d-11b2f1204c75)|15|
+|2.R|[Codecademy:Control Flow](https://www.codecademy.com/courses/learn-javascript/lessons/js-control-flow-deprecated-i/exercises/control-flow-intro?action=resume_content_item):This lesson covers conditionals taught by Code Nation such as if...else, and continues into switch statements.|N/A|45X2|
+|[Jeopardy Review Game](https://jeopardylabs.com/play/not-jeopardy-jeopardy-javascript-review-3) | Intro to JavaScript review game covers jQuery, Variables, Inputs, and Conditionals.|
+
 ----
 ## Unit 3: Tic, Tac, Toe
-
+*Warning some activities may contain ids*
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-
+|3.1||[Calendar Activity](https://popcode.org/?snapshot=dad3634b-caa2-474e-b886-6727f88b7b21): This activity gives students more time to practice calling and working with functions by making a calendar.| [Calendar solution code](https://popcode.org/?snapshot=c1d61613-618a-441d-bb49-dc63a54edd88)|30|
+|3.2|[Complete a Calculator](https://glitch.com/~calculator-practice)|Completing, creating, and calling functions Independent Practice| [Cal Solution](https://glitch.com/~calculator-practice-solution)|20|
+|3.2|[Variable Function Practice](https://glitch.com/~variable-function-practice): Turn parts of the page different colors Guided Practice. Includes topics like: Variables, Functions, Parameters and Scope |[Solution](https://glitch.com/~variable-function-practice-solution)|20|
+|3.3|[Balloon Popping Game](https://glitch.com/~balloon-practice): Variables and Function Practice for use during a guided practice or independent practice |[Balloon Popping solution code](https://glitch.com/~balloon-practice-solution)|20|
 
 ----
 
@@ -88,20 +87,22 @@
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|9.2|[Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e): Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) Note: Exercises written for forEach but can be modified.| [Simple Drills Solution](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)|45|
-|9.R|[Codecademy: Learn JavaScript: Arrays and Loops](https://www.codecademy.com/courses/learn-javascript/lessons/js-arrays-deprecated/exercises/arrays?action=resume_content_item): This lesson expands upon Code Nation topics and includes array methods, for, and while loops.|N/A|45X2|
+|4.2|[Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e): Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) Note: Exercises written for forEach but can be modified.| [Simple Drills Solution](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)|60|
+|4.2|[Codecademy: Learn JavaScript: Arrays and Loops](https://www.codecademy.com/courses/learn-javascript/lessons/js-arrays-deprecated/exercises/arrays?action=resume_content_item): This lesson expands upon Code Nation topics and includes array methods, for, and while loops.|N/A|60X2|
+|4.2|[Kahoot - Array Review](https://play.kahoot.it/#/?quizId=3d033c8b-c1a3-4c6b-9cfc-2f847fbc3981): This is a good review of arrays which could be helpful before starting Objects since syntax is similar|N/A|20|
 ----
 ## Unit 5: MidYear
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |5.3|[TeacherPrep: Working as a programmer](https://techprep.org/why/): This site details the benefits of programming|N/A|15|
-|5R|School Website Rebuild: Have students rebuild their school's website using their HTML, CSS, and Layout and Positioning Skills.|N/A|90|
 
 ----
 ## Unit 6: Giphy
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-
+|6.1|[API Practice Activity](https://popcode.org/?snapshot=bdbb3e82-d31d-49c8-bb32-4db29a79ccb4): Great way to practice APIs |To Be Developed|15|
+|6.1|[Pokemon API Battleground Extension Activity](https://popcode.org/?snapshot=0fc6fc8c-adc5-43d3-a252-95d16544f4f9): Similar to the Do Now activities, this asks students to make two ajax calls to compare two Pokemon and then write a conditional to determine who would win|To Be Developed|15|
+|6.R|[Curated List of Free APIs](https://github.com/toddmotto/public-apis/blob/145ea881b2b15034d7207f7f7b6a781994fbb574/README.md) | Do students want more practice with APIs? Check out this list.|N/A|15|
 ----
 
 ## Unit 7: Client Project
@@ -117,7 +118,7 @@
 ----
 
 
-## Unit 9: Skills Day
+## Skills Day
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 
@@ -192,226 +193,12 @@
 |[Risk Check for New Tech](https://www.commonsense.org/education/digital-citizenship/lesson/risk-check-for-new-tech): New tech, like location services and smart devices, helps make our lives easier and opens opportunities that didn't exist before. But these innovations also come with a cost -- especially to our privacy. Help students consider the benefits and drawbacks of these new technologies -- and decide whether they're ultimately worth it.| Privacy and Security|50|
 |[How Young is Too Young for Social Media](https://www.commonsense.org/education/digital-citizenship/lesson/how-young-is-too-young-for-social-media): Kids have to be at least 13 to sign up for most social media platforms. But we know that many tweens work around the restriction. In doing so they can connect with peers and have fun, but they're also vulnerable to a number of risks -- mainly overuse and challenges to their social-emotional health. Reflecting on age-appropriate content and behaviors can help students think through social media's effects on all of us, regardless of our age.| Privacy and Security|50|
 |[Debating the Privacy Line](https://www.commonsense.org/education/digital-citizenship/lesson/debating-the-privacy-line): Often, the more information we have, the better decisions we're able to make. The power of data can benefit both individuals and governments. But who can be trusted with the responsibility of having all this data? Can governments collect and use it fairly and without violating our privacy? Help students think through this question and become thoughtful influencers of data policy and practice.| Privacy and Security|55|
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-----
-
-## External Resources
-Code Nation has compiled a list of resources that you can use to support student learning on days that Code Nation Volunteers and Program Managers are not in the room. We recommend that you choose the resources that fit your classroom and student needs. You can use multiple different resources throughout the year, or just stick with one or two that you find work well. However, regardless of what you plan to teach on your non-Code Nation days, it's important to establish clear and consistent classroom procedures and routines that stay the same every day. This will help your students be most successful because they will know what to expect every day.
-
-We have included several different instructional resources below with guidelines to when they best fit into our curriculum. While many of the types of lessons can be done independently by students, all require additional planning to ensure a successful lesson plan and high student engagement.
-### Code HS
-#### [CodeHS](http://codehs.com) Lesson Plan
-CodeHS is a comprehensive online teaching platform that has everything you need to teach computer science at your school, including web-based curriculum, teacher tools, administrator insights, and professional development.
-
-CodeHS offers a variety of offerings. Web Design (Picasso) fits best with our HTML/CSS units, while Introduction to Computer Science in JavaScript (Golden) can be used to supplement our JavaScript units.
-
-You can assign students videos, quizzes, examples, and exercises to complete -- and then use your teacher account to check the progress of all students in your class. This work can be taken as a participation or homework grade.
-
-CSS Select By Class Lesson
-|Section|What to Do|Materials|
-|:-------|:-------|:-------|
-|Do Now(5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "Why might you want multiple elements on a page to be styled the same way? Name some similarities between students that are in the same class."*|Paper Do Now|
-|Opening (5 min)|Share and celebrate student progress (leader board, etc.).Set expectations for CodeHS work time: **1.** Computers open, working the whole time. **3.** Eyes on your own screen (unless you are asking for/giving help).**2.** If you get stuck use your resources: reference table, google, ask a friend. *Ex. "This week you've been working with your Code Nation teachers on CSS. Let's review some of the vocabulary that we've learned: CSS selectors, curly bracket, semi-colon, property, value."*|Poster paper with CodeHS work time expectations|
-|Independent Practice (30 min)|Log into your [CodeHS](http://codehs.com) account and classroom. Review computer expectations.Computer passing routine.Independent work time.|Computers Headphones (?)|
-|Closing / Exit ticket (5 min)| Share and celebrate student progress. *Ex. "Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects? "*|NA|
-
-### Codecademy
-[Codecademy](https://www.codecademy.com) Lesson Plan 
-Codecademy is an online educational platform that offers a wide catalog of coding courses. Code Nation students can benefit from creating their own free account and completing exercises in the Web Development career path. Codecademy lessons can be done independently by students on their own laptops.
-
-Just like a regular class day you should establish a consistent routine for Codecademy workdays. Below is a suggested routine, but you can personalize/modify it accordingly.
-
-*NOTE: Codecademy PRO is a paid version of the site. Users can receive a short free trial of PRO, but you should instruct students NOT to click into any of the PRO activities or lessons
-
-HTML Basics Lesson
-|Section|What to Do|Materials|
-|:-------|:-------|:-------|
-|Do Now (5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What is a web browser? Name some popular web browsers. What is HTML? How will you use HTML in Code Nation?"*|Paper do now|
-|Opening (5 min)|Share and celebrate student progress (leader board, etc.). Set expectations for Codecademy work time: **1.**Computers open, working the whole time **2.** Eyes on your own screen (unless you are asking for/giving help) **3**If you get stuck use your resources: reference table, google, ask a friend.*Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."* |Poster paper with Codecademy work time expectations|
-|Independent Practice (30 min)|[Codecademy Link](https://www.codecademy.com/learn/learn-html)Review computer expectations.Computer passing routine.Independent work time.|Computers and Headphones (?)|
-|Closing / Exit ticket(5 min)|Share and celebrate student progress.*Ex. "Turn and talk: What is one new skill you learned today? How will you apply it to your future projects? "*|NA|
-
-### Khan Academy
-[Khan Academy](https://www.khanacademy.org/) Lesson Plan 
-Khan Academy is an online learning tool featuring short videos to model skills for students. Code Nation uses Khan Academy to facilitate student learning of technical concepts during the days of the week that Code Nation staff and volunteers are not present. Khan Academy lessons and exercises can be done independently by students on their own laptops. Students will need headphones to watch the videos--or you can watch them together on the projector.
-
-*Visit the [Teacher Quick-Start Checklist](https://www.khanacademy.org/resources/teacher-essentials/getting-started-on-khan-academy/a/teacher-quick-start-checklist) in order to set up a Khan Academy Classroom
-
-HTML Basics Lesson
-|Section|What to Do|Materials|
-|:-------|:-------|:-------|
-|Do Now (5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What is a web browser? Name some popular web browsers. What is HTML? How will you use HTML in Code Nation?"*|Paper do now|
-|Opening(3 min)|Set expectations for Khan Academy work time:**1.**Computers open, working the whole time **2.**Eyes on your own screen (unless you are asking for/giving help) **3**If you get stuck use your resources: reference table, google, ask a friend. *Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."|Poster paper with Khan Academy work time expectations|
-|Direct Teach (7 min)|Whole class watches a video from the lesson together.*Ex. "Today we are going to watch a video to learn about the web and then we will have a chance to create poems on a webpage!"* |Projector, computer, speakers|
-|Independent Practice(28 min)|[Khan Academy Link](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro)Review computer expectations.Computer passing routine.Independent work time.|Computers and Headphones (?)|
-|Closing / Exit ticket(5 min)|Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects?|NA|
-
-### CS Principles
-[CS Principles](https://curriculum.code.org/csp/) Lesson Plan
-Computer Science Principles is a full-year AP accredited course. It offers a multidisciplinary approach to teaching the underlying principles of computation. The course introduces students to the creative aspects of programming, abstractions, algorithms, large data sets, the Internet, cybersecurity concerns, and computing impacts.  Most lessons can be found [here](https://curriculum.code.org/csp/) though a few suggested lessons above are found on other sites.
-
-General Lesson Plan
-|Section|What to Do|Materials|
-|:-------|:-------|:-------|
-|Do Now(5 min)|Follow the CS Principles lesson plan for the day!|Paper do now|
-|Opening(3 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-|Direct Teach(7 min)| Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-|Guided Practice(10 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-|Independent Practice(15 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-|Closing / Exit ticket(5 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-
-### Creative Computing Guide
-[Scratch](http://scratched.gse.harvard.edu/guide/) Lesson Plan
-Scratch is a programming language that makes it easy to create interactive art, stories, simulations, and games – and share those creations online. ScratchEd is an online community where Scratch Educators share stories, exchange resources, ask questions, and find people. We recommend using the [Creative Computing Guide](http://scratched.gse.harvard.edu/guide/curriculum.html) from ScratchEd to support student learning. Code Nation uses Scratch to facilitate creative and computational thinking on the days of the week that Code Nation staff and volunteers are not present. 
-
-Scratch Unit 0 includes detailed directions on introducing students to Scratch and supporting them with setting up Scratch accounts.
-
-General Lesson Plan 
-|Section|What to Do|Materials|
-|:-------|:-------|:-------|
-|Do Now(5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What are the four parts of the box model? How would you fix this error message in Popcode?"*|Paper do now|
-|Opening(3 min)|Get students excited for the activity of the day!*Ex. Is anyone interested in making animated characters perform actions on their webpage? Today we are going to learn how to make the Scratch cat do something surprising! Check out mine...I taught him to do the Macarena!"*|ScratchEd lesson plan and any listed resources|
-|Direct Teach(7 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!|ScratchEd lesson plan and any listed resources|
-|Independent Practice(15 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!|Computers|
-|Closing / Exit ticket(5 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!*Ex. "What did you figure out? What do you want to know more about?"*|ScratchEd lesson plan and any listed resources|
-
-### Tech in the News
-Tech in the News Lesson Plan
-It's important for students to be aware of what's happening in the tech industry and how it affects them. We suggest several topics, but you are welcome to add additional subjects or choose articles that are more recent. You can print articles and do this activity without computers, or have students read the articles online (check for news sites without paywalls) and answer questions on Google Classroom.
-
-Privacy (or not) Lesson
-|Section|What to Do|Materials|
-|:-------|:-------|:-------|
-|Do Now(5 min)|Give students headlines related to topic. Paper based reflection: What do you already know about this topic? How do you feel about this? How does this affect you? *Ex. "Do you think your phone is listening to you? Do you think other people could guess your passwords? Have you ever gotten spam emails or phone calls?"*|Paper do now|
-|Opening (3 min)|Set expectations for Tech in the News work time: **1** Choose one article and read the whole thing **2** Computers open, working the whole time **3** Eyes on your own screen (unless you are asking for/giving help)If you finish early, research articles with the same topic *Ex. "Today we'll be focused on internet privacy. Choose one of the articles that you just read the headline of and answer the questions. Be ready to discuss!"*|Poster paper with Tech in the News work time expectations|
-|Independent Practice(20 min)|Answer the following questions: (alter questions based on topic) **1** What is the article about? **2** What did you choose this article? Why does it interest you? **3** Describe the technology discussed in this article. **4**Could this technology be helpful in other ways? **5** What does this make you want to learn more about?|Computers OR Paper|
-|Group Discussion (12 min)|Options: **1** Have students pair up with students who read the same article and discuss.**2** Have students pair up with students who read a different article and discuss **3** If all students read the same article, discuss as a whole class|Computers OR Paper|
-|Closing / Exit ticket(5 min)|Turn and talk: What did you learned today? How will this change how you feel about/interact with tech?|NA|
-
-### Digital Citizenship
-[Digital Citizenship](https://www.commonsense.org/education/digital-citizenship/curriculum) Lesson Plan
-Common Sense Education offers a full digital citizenship curriculum, including all materials and lesson plans.
-
-General Lesson Plan
-|Section|What to Do|Materials|
-|:-------|:-------|:-------|
-|Do Now(5 min)|Follow the Common Sense Education lesson plan for the day!|Paper do now|
-|Opening(3 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
-|Direct Teach(7 min) |Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
-|Guided Practice(10 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
-|Independent Practice(15 min)|Follow the Common Sense Education lesson plan for the day!Common Sense Education lesson plan and any listed resources|
-|Closing / Exit ticket(5 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
-
-
-
-----
-If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the
-[feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfiZv1Y0U4Fr5k2iFVWRIVg2x7Su-r1hLoH0qb5RCMlNsxUjQ/viewform) so it can be added to this year's Wiki.
-
-
-## Unit 1: Pig Latinizer
-
-|Resource|Description|
-|:-------|:-------|
-|[Game](http://learngitbranching.js.org/)|Learn Git Branching|
-| GitHub [CheatSheet](https://education.github.com/git-cheat-sheet-education.pdf)| Here's a GitHub cheat sheet to make pushing a little easier|
-| Git Basic Workflow [Codecademy Lesson](https://www.codecademy.com/learn/learn-git) | Codecademy Git practice|
-|[How To - Cloud9 Guide](https://docs.google.com/document/d/1PJYML7eRVEh8o-que4wH2qnaZfo86jV6cNyiLQocVQA/edit#)| Learn how to use the Cloud 9 platform to its full potential|
-|[How To - Repl.it Guide](https://docs.google.com/document/d/1Ti71L8dp_E6UBf44wFJYQVN7A8RDq9saEnuDAXQMRqg/edit)| Learn how to use the Repl.it platform to its full potential|
-|[Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng)|  Do your students need help with positioning on the page? Check out these slides.|
-|[Pull Requests](https://docs.google.com/presentation/d/159OzEbHSzOu3iIhG6wUDHtAxp15w7mazMn-UlHPCr_A/edit#slide=id.g14ecb9111c_1_0)| A Supplemental lesson for learning about Github|
-|[Foundations CSS Project](https://docs.google.com/presentation/d/19UviwTvErCr7RLr2K41hjtagvfpUi84BxbMncyGWY30/edit#slide=id.g25d89d9e23_1_0) | In this project coders use class selectors and class attributes to style an awards website.
-|[Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d)| This Popcode allows students to manipulate each of the box model properties and values in real-time and see their effects on how the content appears on the page|
-|[Flexbox Froggy](https://flexboxfroggy.com/) | Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!|
-|[Flexbox Defense](http://www.flexboxdefense.com/) | Write CSS code to move defense towers into place to attack against enemies!|
-|[Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) | A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.|
-|[YouTube Flexbox](https://popcode.org/?snapshot=e97cead4-ad79-4a27-9957-1d7b78dcd900) | Fix YouTube's website with flexbox. |
-[Documentation and Debugging Lesson](https://docs.google.com/presentation/d/1WYh4F3e3J3dQaCT00J931spS6xuV0j99c3mfKY2W3wk/edit#slide=id.g1d0118cf2a_0_406) | In this lesson, coders learn how to read the documentation, debug, and explore and use new Bootstrap concepts on their own. |
-|[Foundations Input Lesson](https://docs.google.com/presentation/d/1K88zeTj9N0IRMf5URESoO9ycrEjH7QXJtFInUVmvnh0/edit#slide=id.g1d0118cf2a_0_406) |  In this lesson, students use input.val() to build the Instagram comment component.|
-|[Foundations Conditional Project](https://docs.google.com/presentation/d/1-pqQgaqHYFHduV4jS1zzSrsC-k_vV1uohnHdR6CA4q0/edit#slide=id.g3d6c1e5ab7_0_0) | In this project, coders use conditional statements to create a character quiz. |
-|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) | Use Variables, String Concatenation, and .val() to help Carlton build a packing list. |
-|[Jeopardy Review Game](https://jeopardylabs.com/play/not-jeopardy-jeopardy-javascript-review-3) | Intro to JavaScript review game covers jQuery, Variables, Inputs, and Conditionals.|
-----
-
-## Unit 2: RPS
-
-|Resource|Description|
-|:-------|:-------|
-|[Calculator Project](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit10/projects/project2) |  If you're students aren't keen on the RPS project, give this one a shot. This project asks the students to create a calculator with basic functionality. This project provides the student with a lot of solution code. Students will need only to create functions for each calculator action.|
-|[Calendar Activity](https://popcode.org/?snapshot=dad3634b-caa2-474e-b886-6727f88b7b21) | This activity gives students more time to practice calling and working with functions by making a calendar. It also gives students an opportunity to review flexbox concepts if they haven't mastered them, review class selectors, and preview Unit 4 concepts. Here's the [solution code](https://popcode.org/?snapshot=c1d61613-618a-441d-bb49-dc63a54edd88)|
-| [2.2 Kahoot](https://create.kahoot.it/details/02-2-scripted-salesforce-adv-class/5c93cb9e-013a-4da0-ae81-0d002db20d74) | Variable Practice Note: this uses `let` instead of `var`.|
-----
-
-## Unit 3: Tic Tac Toe
-
-|Resource|Description|
-|:-------|:-------|
-|[Array and Loop Simple Drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)| |
-|[Color Changer Project](https://popcode.org/?snapshot=56b32233-6764-4864-af98-d7de38fa1284) | In this project, students loop through an array to display random colors.|
-|[Foundations Shopping Cart Lesson](https://docs.google.com/presentation/d/1_I5c2qelCRsds4Lxc6qgVI07gUqo-4KOUBPB8LrdZHg/edit#slide=id.g3e7229ea16_2_0) |  In this project, coders will use forEach loops to iterate over arrays in order to create live shopping carts.|
-|[Complete a Calculator](https://glitch.com/~calculator-practice)|Completing, creating, and calling functions Independent Practice [Solution](https://glitch.com/~calculator-practice-solution)|
-|[Variable Function Practice](https://glitch.com/~variable-function-practice)|Turn parts of the page different colors Guided Practice. Includes topics like: Variables, Functions, Parameters and Scope [Solution](https://glitch.com/~variable-function-practice-solution)|
-|[Balloon Popping Game](https://glitch.com/~balloon-practice)|Variables and Function Practice for use during a guided practice or independent practice [solution code](https://glitch.com/~balloon-practice)|
-----
-
-## Unit 4: Iteration and Data Structures: Playlist
-
-|Resource|Description|
-|:-------|:-------|
-|[Playlist Project w/ Objects](https://github.com/ScriptEdcurriculum/curriculum17-18/blob/master/advanced/units/unit4) | This an alternate Playlist project that uses objects instead of just arrays.|
-|[Kahoot - Array Review](https://play.kahoot.it/#/?quizId=3d033c8b-c1a3-4c6b-9cfc-2f847fbc3981) | This is a good review of arrays which could be helpful before starting Objects since syntax is similar|
 ----
 
 
-## Unit 5: Giphy
 
-|Resource|Description|
-|:-------|:-------|
-|[API Practice Activity](https://popcode.org/?snapshot=bdbb3e82-d31d-49c8-bb32-4db29a79ccb4) | Great way to practice APIs |
-|[Pokemon API Battleground Extension Activity](https://popcode.org/?snapshot=0fc6fc8c-adc5-43d3-a252-95d16544f4f9) | Similar to the Do Now activities, this asks students to make two ajax calls to compare two Pokemon and then write a conditional to determine who would win|
-|[Curated List of Free APIs](https://github.com/toddmotto/public-apis/blob/145ea881b2b15034d7207f7f7b6a781994fbb574/README.md) | Do students want more practice with APIs? Check out this list.|
-----
-## Unit 6: React: Jeopardy
-## Unit 7: Client Project
-## End of Year Unit
-|Resource|Description|
-|:-------|:-------|
-|[End of Year Review Worksheet](https://docs.google.com/document/d/1YN9C4xMZPbYh_CJi6-6WF-fTVPqbZUX_OpFTezhy1CA/edit) | This worksheet reviews all material covered this year.|
-----
 
-## Skills Days
 
-## Non-Internet Activities
-|Resource|Description|
-|:-------|:-------|
-|[Coding Race Activity](https://docs.google.com/document/d/1OAFZ5bHCTOdDEfPaigZgAlOgh43fwMUOpjY3p6tj5Z8/edit) |  A team-based debugging activity with several rounds and an answer key.|
-----
 
-## Other
 
-|Resource|Description|
-|:-------|:-------|
-|[Algorithms](https://docs.google.com/presentation/d/1e6-VRFrFIvtS12gBb86giq5UEnMfYKfhwyCukWNtK0Q/edit?ts=58745e9b#slide=id.g1a6addcc80_0_13) |  Use Scratch to practice creating an algorithm.|
-|[Vocabulary Posters](https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) | Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.|
-|[Interactive jQuery Reference Table](https://popcode.org/?snapshot=2982d21a-0fbc-4fb9-b2ca-d64cd775e098) | This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|
-|[In-Class Hackathon](https://docs.google.com/presentation/d/188SbubVsDb0FaDEQjokigsEAJ1Ucb1uVuJEqee819WE/edit#slide=id.gd82302a88_0_0) | In this project, the students are given an in-class hackathon in which they will partner up in small groups to create a project over multiple classes.|
-|[Commenting](https://docs.google.com/presentation/d/1s7hDP4IZSXYTwa2vAKLHgzXgZW0gDpCPHp6JK3nqczo/edit?usp=sharing) | In this project, the students are asked to read and create comments meaningfully for HTML, CSS and JavaScript.|
+
