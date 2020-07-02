@@ -43,7 +43,6 @@
 |:-------|:-------|:-------|:-------|
 |3.1|[Cascading Style Sheet](https://wattenberger.com/blog/css-cascade): Resource to explain cascading style sheets.|N/A|45|
 |3.1| [Khan Academy:Intro to CSS](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-css/p/css-basics):  (13m video + 20m activities) |[N/A|33|
-
 |3.2|[Additional Class Attribute Slides](https://docs.google.com/presentation/d/1PbifBCwHdqhZss_s9U7VHuk1_0-hQzTh6iK6Fjy-HsA/edit#slide=id.g469abb61b3_0_0): Describe how to use classes using shapes and colors|N/A|7|
 |3.3| [Codecademy: Learn CSS: Selectors and Visual Rules](https://www.codecademy.com/learn/learn-css/modules/learn-css-selectors-visual-rules): This section aligns closely with what students learn with Code Nation and also adds information about “ids” and the “!important” rule which are not discussed in this unit |N/A|45X5|
 |3.3|[NYC Landmark CSS Practice](https://popcode.org/?snapshot=c283ff3b-515b-4e73-a91f-9ca749a39732): Here is a list of tourist attractions around all of NYC’s 5 boroughs. Add classes for the attractions based on the borough. |To Be Developed|15|
