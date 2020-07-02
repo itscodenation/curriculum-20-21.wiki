@@ -10,6 +10,8 @@
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
+|1.1| [Code HS Getting Started - What is the Web?](https://codehs.com/library/course/1939/module/2817): Students get a high level introduction to the Internet and how it functions, investigate how the Internet has impacted society over time, and set course goals for themselves.|N/A|45X3|
+|1.1| [Codecademy](https://www.codecademy.com/learn/welcome-to-codecademy): This section allows students to make small changes to preexisting code so they can get excited about what programming can do|N/A|45|
 |1.2| [Google Classroom Facebook App](https://itscodenation.github.io/google-classroom-facebook/): We know remembering students' names can be tough, especially if you have a large class. This app uses the Google Classroom API to help you learn the names of the students in your classroom.- Written by Xavi Ramirez|N/A|N/A|
 |1.3| [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=b0b290fc-2e3e-45c2-9074-d015780d28b4): Volunteers can use this fun bingo game as a team-building activity. Volunteers should update the questions for their classrooms. You'll split the class into 3 teams and have them answer questions from week 1.|N/A|15-30|
 
@@ -19,8 +21,19 @@
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
+|2.1| [Khan Academy: basic Terminology](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro): Whole group to introduction to basic terminology|N/A|3|
 |2.2| [HTML Madlibs](https://popcode.org/?gist=d80474fba512f1125127ace3120834ae): This activity gives students a chance to practice filling in paragraph tags and then creates a fun story.|[HTML Madlibs Solution](https://popcode.org/?snapshot=e8e65a2e-3276-476d-b24d-42d978cd4f18)|15|
+|2.2| [Khan Academy: Intro to HTML](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro):  (13m video + 20m activities)|[N/A|33|
+|2.2| [Popcode Lab](https://popcode.org/?snapshot=c33ecd0f-7c43-4538-9248-400dff17b5b8):Use basic tags to tell us about yourself|To be developed|30|
+|2.3| [Popcode Lab](https://popcode.org/?snapshot=cb1ea284-e50c-4641-b3f4-95debb8c13c3):You have been hired as a web developer by The New York Times. Help build out their HTML|To be developed|30|
+|2.4| [Popcode Lab](https://popcode.org/?snapshot=55438944-d7c8-4501-b85b-8824026d2c40):Create a web of a famous person you look up to.|To be developed|30|
+|2.4| [Khan Academy:More HTML](https://www.khanacademy.org/computing/computer-programming/html-css/html-tags-continued/p/html-links):  14m video + 15m activities)|[N/A|29|
+|2.5| [Popcode Lab](https://popcode.org/?snapshot=bef890e5-0f73-446a-adb4-3cdb38dd871c):Use HTML to answer the question: "What is the impact of technology in the classroom?"|To be developed|30|
 |2.R| [Unit 1 Catch-Up](https://docs.google.com/presentation/d/1HJVVGv44_uGyyAg5z2lF5CnhI9igUSv25qgwysqmlio/edit?usp=sharing): Have a student starting late? need to catch them up? This is a great intro or review deck for Unit 1 HTML.|N/A|45|
+|2.R| [Code HS: HTML - Structuring Websites](https://codehs.com/library/course/1939/module/2818): In this unit, students learn about the language behind all websites: HTML. Students learn about several different HTML tags as well as the basic structure of a web page. Students use HTML to develop several of their own creative web pages.|N/A|45X11|
+|2.R| [Codecademy: Introduction to HTML](https://www.codecademy.com/courses/learn-html/lessons/intro-to-html/exercises/intro):This section aligns closely with what students learn with Code Nation.|N/A|45X3|
+|2.Extension| [Codecademy: Tables](https://www.codecademy.com/courses/learn-html/lessons/tables/exercises/why-tables): This section covers a new HTML element that Code Nation does not cover but can be implemented by students once learned|N/A|45|
+|2.Extension| [Codecademy:HTML Document Standards](https://www.codecademy.com/courses/learn-html/lessons/common-html-elements/exercises/prepare-html): This section covers slightly more advanced coding concepts about HTML structure that Code Nation generally skips over|N/A|45|
 
 
 ----
@@ -29,12 +42,23 @@
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |3.1|[Cascading Style Sheet](https://wattenberger.com/blog/css-cascade): Resource to explain cascading style sheets.|N/A|45|
+|3.1| [Khan Academy:Intro to CSS](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-css/p/css-basics):  (13m video + 20m activities) |[N/A|33|
+
 |3.2|[Additional Class Attribute Slides](https://docs.google.com/presentation/d/1PbifBCwHdqhZss_s9U7VHuk1_0-hQzTh6iK6Fjy-HsA/edit#slide=id.g469abb61b3_0_0): Describe how to use classes using shapes and colors|N/A|7|
-|3.4|[NYC Landmark CSS Practice](https://popcode.org/?snapshot=c283ff3b-515b-4e73-a91f-9ca749a39732): Here is a list of tourist attractions around all of NYC’s 5 boroughs. Add classes for the attractions based on the borough. |To Be Developed|15|
+|3.3| [Codecademy: Learn CSS: Selectors and Visual Rules](https://www.codecademy.com/learn/learn-css/modules/learn-css-selectors-visual-rules): This section aligns closely with what students learn with Code Nation and also adds information about “ids” and the “!important” rule which are not discussed in this unit |N/A|45X5|
+|3.3|[NYC Landmark CSS Practice](https://popcode.org/?snapshot=c283ff3b-515b-4e73-a91f-9ca749a39732): Here is a list of tourist attractions around all of NYC’s 5 boroughs. Add classes for the attractions based on the borough. |To Be Developed|15|
+|3.3| [Codecademy:Learn CSS: Colors](https://www.codecademy.com/courses/learn-css/lessons/color/exercises/what-is-color?action=resume_content_item):This section reviews concepts about changing colors in CSS that students will be familiar with, while also delving into additional concepts not covered in class. |N/A|45X3|
+|3.4|[Codecademy: Typography](https://www.codecademy.com/courses/learn-css/lessons/css-typography/exercises/typography?action=resume_content_item):Reviews concepts that students have learned (mainly “font-family”) and also teaches new concepts such as “font-weight”|N/A|45X3|
 |3.P|[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0): This is an optional extension activity that can be used if students are not utilizing the Reference Table.|N/A|10|
-|3.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45|
+|3.P|[Dinner Menu](https://popcode.org/?snapshot=40e41782-3189-4706-9f5a-6cfeb4ffbc23): Use HTML and CSS to create a dinner menu|To be Developed|45|
+
+|3.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45X2|
 |3.R|[Kahoot Unit 2](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.|N/A|15-20|
 |3.R|[Extended HTML and CSS review Kahoot!](https://create.kahoot.it/share/html-css-units-1-3-review/c846db3e-3381-42df-a92e-15bc0754ce7c): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|45|
+|3.R| [Code HS: Styling Websites](https://codehs.com/library/course/1939/module/2819): In this unit, students learn the language CSS and use it to style their web pages. Students learn about the benefits of styling with CSS, and will use CSS to create several styled web pages of their own.|N/A|45X6|
+|3.Extension| [Patternizer](https://patternizer.com/w2gr): Fun way to learn about CSS Properties and design. |N/A|30|
+
+
 ----
 
 ## Unit 4: Layout and Positioning
@@ -56,6 +80,7 @@
 ## Unit 5: Professional Skills
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
+|5.3|[TeacherPrep: Working as a programmer](https://techprep.org/why/): This site details the benefits of programming|N/A|15|
 |5R|School Website Rebuild: Have students rebuild their school's website using their HTML, CSS, and Layout and Positioning Skills.|N/A|90|
 ----
 ## Unit 6: jQuery
@@ -124,6 +149,9 @@
 |Resource and Description|
 |:-------|
 |[Tech & Society Writing Prompts](https://docs.google.com/document/d/12LI8rWUpS_XMb0sZuLvCmKHRmuHUSPyhiE6vtesU7bs/edit?usp=sharing): Tech & Society writing prompts, specifically for students who cannot do much coding practice at home and/or have limited access.|
+|[Nine Themes of Digital Citizenship](https://www.digitalcitizenship.net/nine-elements.html): Overview of 9 themes of Digital Citizenship.|
+[Icebreakers and Teambuilder Bank](https://docs.google.com/document/d/1NuY9Fcipkr4JSiwShOp7SZCj3JR-VGaXVLEG9mPKPGg/edit): A list of icebreakers for any setting.|
+
 ----
 
 ## Games
@@ -135,6 +163,8 @@
 | [Lightbot](http://lightbot.com/flash.html): Program Lightbot to light up all of the blue squares!|
 | [Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|
 | [Grasshopper](https://grasshopper.app/): Grasshopper is the coding app for beginners. With fun, quick lessons on your phone, the app teaches adult learners to write real JavaScript.|
+| [Erase All Kittens](https://eraseallkittens.com/):E.A.K. is an online game that provides kids aged 8-14 with knowledge of both computational thinking and professional coding languages, to prepare them for 21st Century degrees and careers.|
+
 ----
 ## Other
 
@@ -143,7 +173,25 @@
 | [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)|
 | [Field Trip (Pre and Post)](https://docs.google.com/presentation/d/1FboqRPul2SI5qQ9Yt6nwNmkpOz1LCPlXWK1Tw6bJ2xY/edit?usp=sharing): Use these 10-15 minute activities before and after your field trip to make sure students are prepared for the trip and leave a good impression.|
 | [Field Trip Shark Tank Activity](https://docs.google.com/presentation/d/1Fb8VNED_kIR5PC5qnsMDDJp-VqxIIabrqhCxNFiBJe8/edit#slide=id.g44f806dbe7_0_119):  Need a fun activity for a Field Trip? Check out this activity based on the hit show, Shark Tank!|
-| [Celebrating Cultural Heritage](https://sites.google.com/sfusd.edu/csplc/resources/cultural-heritage): Resources around Hispanic, Native American, Black, Women, and LGBTQ folx in tech.|
+----
+## Digital Citizenship
+|Resource and Description|Theme|Minutes|
+|:-------|:-------|:-------|
+|[My Digital Life is Like...](https://www.commonsense.org/education/digital-citizenship/lesson/my-digital-life-is-like): We often use our phones or other devices without even thinking about it. But paying closer attention to how -- and how much -- we use digital media can help us find better balance in our lives. Challenge students to truly consider how digital media adds to -- or takes away from -- their overall quality of life.| Media Balance and Wellbeing|45|
+|[Social Media and How You Feel](https://www.commonsense.org/education/digital-citizenship/lesson/social-media-and-how-you-feel): Social media plays a big role in most teens' lives, and research shows that it causes intense feelings -- both positive and negative. But not all media use is the same. There are many benefits that come with both active and passive media use. For better social and emotional well-being, encourage students to become creators of digital media, not just consumers.| Media Balance and Wellbeing|50|
+|[Can Media Be Addictive?](https://www.commonsense.org/education/digital-citizenship/lesson/can-media-be-addictive): The word "addiction" packs a heavy punch, and the research is inconclusive on whether it's truly accurate when it comes to digital device use. What's certain, however, is that as people use devices and apps more, profits increase for the companies who make them. Help your students recognize how most of the technology they use is designed to keep them hooked, and help them use this as an opportunity to find more balance in their digital lives.| Media Balance and Wellbeing|60|
+|[The Health of Screentime](https://www.commonsense.org/education/digital-citizenship/lesson/the-health-effects-of-screen-time):The research is still out when it comes to exactly how screen time affects our health. But one area where we know it does is our sleep. Just having a device near us seems to change the way our brains work. Help students learn that being responsible with digital media means adjusting how we use it so it isn't unhealthy for our bodies or our brains.| Media Balance and Wellbeing|45|
+|[Protecting Online Reputations](https://www.commonsense.org/education/digital-citizenship/lesson/protecting-online-reputations):Tagging friends on social media is a great way to connect with others and capture memorable experiences. But what if they don't want to be tagged? Encourage your students to take responsibility for how they may affect the digital footprints of others.| Digital Footprint and Identity|50|
+|[Curated Lives](https://www.commonsense.org/education/digital-citizenship/lesson/curated-lives):Social media gives us a chance to choose how we present ourselves to the world. We can snap and share a pic in the moment or carefully stage photos and select only the ones we think are best. When students reflect on these choices, they can better understand the self they are presenting and the self they aim to be.| Digital Footprint and Identity|50|
+|[Whos is Looking at Your digital Footprint](https://www.commonsense.org/education/digital-citizenship/lesson/whos-looking-at-your-digital-footprint):Our digital footprints can have a powerful impact on our future. This can be a scary thought, given that what's in our digital footprint isn't always in our control. Teach students that digital footprints are an opportunity to showcase their best selves and craft a footprint that leads to future success.| Digital Footprint and Identity|50|
+|[The Change You Want to See](https://www.commonsense.org/education/digital-citizenship/lesson/the-change-you-want-to-see):Research shows that happiness in life is less about what you do and more about why you do it. When your actions have purpose, they lead to positive results -- both for you and the world. Help students use the power of the internet to turn their personal passions into positive impact.| Digital Footprint and Identity|50|
+
+
+
+
+
+
+
 ----
 
 ## External Resources
@@ -162,12 +210,12 @@ CSS Select By Class Lesson
 |Section|What to Do|Materials|
 |:-------|:-------|:-------|
 |Do Now(5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "Why might you want multiple elements on a page to be styled the same way? Name some similarities between students that are in the same class."*|Paper Do Now|
-|Opening (5 min)|Share and celebrate student progress (leader board, etc.).Set expectations for CodeHS work time: 1. Computers open, working the whole time. 1. Eyes on your own screen (unless you are asking for/giving help).1. If you get stuck use your resources: reference table, google, ask a friend. *Ex. "This week you've been working with your Code Nation teachers on CSS. Let's review some of the vocabulary that we've learned: CSS selectors, curly bracket, semi-colon, property, value."*|Poster paper with CodeHS work time expectations|
-|Independent Practice (30 min)|Log into your CodeHS account and classroom. Review computer expectations.Computer passing routine.Independent work time.|Computers Headphones (?)|
+|Opening (5 min)|Share and celebrate student progress (leader board, etc.).Set expectations for CodeHS work time: **1.** Computers open, working the whole time. **3.** Eyes on your own screen (unless you are asking for/giving help).**2.** If you get stuck use your resources: reference table, google, ask a friend. *Ex. "This week you've been working with your Code Nation teachers on CSS. Let's review some of the vocabulary that we've learned: CSS selectors, curly bracket, semi-colon, property, value."*|Poster paper with CodeHS work time expectations|
+|Independent Practice (30 min)|Log into your [CodeHS](http://codehs.com) account and classroom. Review computer expectations.Computer passing routine.Independent work time.|Computers Headphones (?)|
 |Closing / Exit ticket (5 min)| Share and celebrate student progress. *Ex. "Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects? "*|NA|
 
-
-Codecademy Lesson Plan 
+### Codecademy
+[Codecademy](https://www.codecademy.com) Lesson Plan 
 Codecademy is an online educational platform that offers a wide catalog of coding courses. Code Nation students can benefit from creating their own free account and completing exercises in the Web Development career path. Codecademy lessons can be done independently by students on their own laptops.
 
 Just like a regular class day you should establish a consistent routine for Codecademy work days. Below is a suggested routine, but you can personalize/modify accordingly.
@@ -175,245 +223,83 @@ Just like a regular class day you should establish a consistent routine for Code
 *NOTE: Codecademy PRO is a paid version of the site. Users can receive a short free trial of PRO, but you should instruct students NOT to click into any of the PRO activities or lessons
 
 HTML Basics Lesson
-Section
-What to Do
-Materials
-Do Now
-(5 min)
-Paper based reflection question based on the lesson or recently covered topics. 
-Ex. "What is a web browser? Name some popular web browsers. What is HTML? How will you use HTML in Code Nation?"
-Paper do now
-Opening
-(5 min)
-Share and celebrate student progress (leader board, etc.).
+|Section|What to Do|Materials|
+|:-------|:-------|:-------|
+|Do Now (5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What is a web browser? Name some popular web browsers. What is HTML? How will you use HTML in Code Nation?"*|Paper do now|
+|Opening (5 min)|Share and celebrate student progress (leader board, etc.). Set expectations for Codecademy work time: **1.**Computers open, working the whole time **2.** Eyes on your own screen (unless you are asking for/giving help) **3**If you get stuck use your resources: reference table, google, ask a friend.*Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."* |Poster paper with Codecademy work time expectations|
+|Independent Practice (30 min)|[Codecademy Link](https://www.codecademy.com/learn/learn-html)Review computer expectations.Computer passing routine.Independent work time.|Computers and Headphones (?)|
+|Closing / Exit ticket(5 min)|Share and celebrate student progress.*Ex. "Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects? "*|NA|
 
-Set expectations for Codecademy work time:
-Computers open, working the whole time
-Eyes on your own screen (unless you are asking for/giving help)
-If you get stuck use your resources: reference table, google, ask a friend.
-Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."
-Poster paper with Codecademy work time expectations
-Independent Practice
-(30 min)
-Codecademy Link
-Review computer expectations.
-Computer passing routine.
-Independent work time.
-Computers
-Headphones (?)
-Closing / 
-Exit ticket
-(5 min)
-Share and celebrate student progress.
-
-Ex. "Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects? "
-NA
-
-
-Khan Academy Lesson Plan 
+### Khan Academy
+[Khan Academy](https://www.khanacademy.org/) Lesson Plan 
 Khan Academy is an online learning tool featuring short videos to model skills for students. Code Nation uses Khan Academy to facilitate student learning of technical concepts during the days of the week that Code Nation staff and volunteers are not present. Khan Academy lessons and exercises can be done independently by students on their own laptops. Students will need headphones to watch the videos--or you can watch them together on the projector.
 
-*Visit the Teacher Quick-Start Checklist in order to set up a Khan Academy Classroom
+*Visit the [Teacher Quick-Start Checklist](https://www.khanacademy.org/resources/teacher-essentials/getting-started-on-khan-academy/a/teacher-quick-start-checklist) in order to set up a Khan Academy Classroom
 
 HTML Basics Lesson
-Section
-What to Do
-Materials
-Do Now
-(5 min)
-Paper based reflection question based on the lesson or recently covered topics. 
-Ex. "What is a web browser? Name some popular web browsers. What is HTML? How will you use HTML in Code Nation?"
-Paper do now
-Opening
-(3 min)
-Set expectations for Khan Academy work time:
-Computers open, working the whole time
-Eyes on your own screen (unless you are asking for/giving help)
-If you get stuck use your resources: reference table, google, ask a friend.
-Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."
-Poster paper with Khan Academy work time expectations
-Direct Teach
-(7 min)
-Whole class watches a video from the lesson together.
-Ex. "Today we are going to watch a video to learn about the web and then we will have a chance to create poems on a webpage!"
-Projector, computer, speakers
-Independent Practice
-(28 min)
-Khan Academy Link
-Review computer expectations.
-Computer passing routine.
-Independent work time.
-Computers
-Headphones (?)
-Closing / 
-Exit ticket
-(5 min)
-Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects?
-NA
+|Section|What to Do|Materials|
+|:-------|:-------|:-------|
+|Do Now (5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What is a web browser? Name some popular web browsers. What is HTML? How will you use HTML in Code Nation?"*|Paper do now|
+|Opening(3 min)|Set expectations for Khan Academy work time:**1.**Computers open, working the whole time **2.**Eyes on your own screen (unless you are asking for/giving help) **3**If you get stuck use your resources: reference table, google, ask a friend. *Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."|Poster paper with Khan Academy work time expectations|
+|Direct Teach (7 min)|Whole class watches a video from the lesson together.*Ex. "Today we are going to watch a video to learn about the web and then we will have a chance to create poems on a webpage!"* |Projector, computer, speakers|
+|Independent Practice(28 min)|[Khan Academy Link](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro)Review computer expectations.Computer passing routine.Independent work time.|Computers and Headphones (?)|
+|Closing / Exit ticket(5 min)|Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects?|NA|
 
-CS Principles Lesson Plan
-Computer Science Principles is a full-year AP accredited course. It offers a multidisciplinary approach to teaching the underlying principles of computation. The course introduces students to the creative aspects of programming, abstractions, algorithms, large data sets, the Internet, cybersecurity concerns, and computing impacts.  Most lessons can be found here though a few suggested lessons above are found on other sites.
+### CS Principles
+[CS Principles](https://curriculum.code.org/csp/) Lesson Plan
+Computer Science Principles is a full-year AP accredited course. It offers a multidisciplinary approach to teaching the underlying principles of computation. The course introduces students to the creative aspects of programming, abstractions, algorithms, large data sets, the Internet, cybersecurity concerns, and computing impacts.  Most lessons can be found [here](https://curriculum.code.org/csp/) though a few suggested lessons above are found on other sites.
 
 General Lesson Plan
-Section
-What to Do
-Materials
-Do Now
-(5 min)
-Follow the CS Principles lesson plan for the day!
-Paper do now
-Opening
-(3 min)
-Follow the CS Principles lesson plan for the day!
-CS Principles lesson plan and any listed resources
-Direct Teach
-(7 min) 
-Follow the CS Principles lesson plan for the day!
-CS Principles lesson plan and any listed resources
-Guided Practice
-(10 min)
-Follow the CS Principles lesson plan for the day!
-CS Principles lesson plan and any listed resources
-Independent 
-Practice
-(15 min)
-Follow the CS Principles lesson plan for the day!
-CS Principles lesson plan and any listed resources
-Closing / 
-Exit ticket
-(5 min)
-Follow the CS Principles lesson plan for the day!
-CS Principles lesson plan and any listed resources
+|Section|What to Do|Materials|
+|:-------|:-------|:-------|
+|Do Now(5 min)|Follow the CS Principles lesson plan for the day!|Paper do now|
+|Opening(3 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
+|Direct Teach(7 min)| Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
+|Guided Practice(10 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
+|Independent Practice(15 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
+|Closing / Exit ticket(5 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
 
-
-Scratch Lesson Plan
-Scratch is a programming language that makes it easy to create interactive art, stories, simulations, and games – and share those creations online. ScratchEd is an online community where Scratch Educators share stories, exchange resources, ask questions, and find people. We recommend using the Creative Computing Guide from ScratchEd to support student learning. Code Nation uses Scratch to facilitate creative and computational thinking on the days of the week that Code Nation staff and volunteers are not present. 
+### Creative Computing Guide
+[Scratch](http://scratched.gse.harvard.edu/guide/) Lesson Plan
+Scratch is a programming language that makes it easy to create interactive art, stories, simulations, and games – and share those creations online. ScratchEd is an online community where Scratch Educators share stories, exchange resources, ask questions, and find people. We recommend using the [Creative Computing Guide](http://scratched.gse.harvard.edu/guide/curriculum.html) from ScratchEd to support student learning. Code Nation uses Scratch to facilitate creative and computational thinking on the days of the week that Code Nation staff and volunteers are not present. 
 
 Scratch Unit 0 includes detailed directions on introducing students to Scratch and supporting them with setting up Scratch accounts.
 
 General Lesson Plan 
-Section
-What to Do
-Materials
-Do Now
-(5 min)
-Paper based reflection question based on the lesson or recently covered topics. 
-Ex. "What are the four parts of the box model?
-How would you fix this error message in Popcode?"
-Paper do now
-Opening
-(3 min)
-Get students excited for the activity of the day!
+|Section|What to Do|Materials|
+|:-------|:-------|:-------|
+|Do Now(5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What are the four parts of the box model? How would you fix this error message in Popcode?"*|Paper do now|
+|Opening(3 min)|Get students excited for the activity of the day!*Ex. Is anyone interested in making animated characters perform actions on their webpage? Today we are going to learn how to make the Scratch cat do something surprising! Check out mine...I taught him to do the Macarena!"*|ScratchEd lesson plan and any listed resources|
+|Direct Teach(7 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!|ScratchEd lesson plan and any listed resources|
+|Independent Practice(15 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!|Computers|
+|Closing / Exit ticket(5 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!*Ex. "What did you figure out? What do you want to know more about?"*|ScratchEd lesson plan and any listed resources|
 
-Ex. Is anyone interested in making animated characters perform actions on their webpage? Today we are going to learn how to make the Scratch cat do something surprising! Check out mine...I taught him to do the Macarena!"
-ScratchEd lesson plan and any listed resources
-Direct Teach
-(7 min)
-Follow the ScratchEd Creative Computing Guide lesson plan for the day!
-
-
-ScratchEd lesson plan and any listed resources
-Independent Practice
-(15 min)
-Follow the ScratchEd Creative Computing Guide lesson plan for the day!
-Computers
-
-
-Closing / 
-Exit ticket
-(5 min)
-Follow the ScratchEd Creative Computing Guide lesson plan for the day!
-
-Ex. "What did you figure out? What do you want to know more about?"
-ScratchEd lesson plan and any listed resources
-
-
+### Tech in the News
 Tech in the News Lesson Plan
 It's important for students to be aware of what's happening in the tech industry and how it affects them. We suggest several topics, but you are welcome to add additional subjects or choose articles that are more recent. You can print articles and do this activity without computers, or have students read the articles online (check for news sites without paywalls) and answer questions on Google Classroom.
 
 Privacy (or not) Lesson
-Section
-What to Do
-Materials
-Do Now
-(5 min)
-Give students headlines related to topic.
-Paper based reflection: What do you already know about this topic? How do you feel about this? How does this affect you?
-Ex. "Do you think your phone is listening to you? Do you think other people could guess your passwords? Have you ever gotten spam emails or phone calls?"
-Paper do now
-Opening
-(3 min)
-Set expectations for Tech in the News work time:
-Choose one article and read the whole thing
-Computers open, working the whole time
-Eyes on your own screen (unless you are asking for/giving help)
-If you finish early, research articles with the same topic
-Ex. "Today we'll be focused on internet privacy. Choose one of the articles that you just read the headline of and answer the questions. Be ready to discuss!"
-Poster paper with Tech in the News work time expectations
-Independent Practice
-(20 min)
-Answer the following questions: (alter questions based on topic)
-What is the article about?
-What did you choose this article? Why does it interest you?
-Describe the technology discussed in this article.
-Could this technology be helpful in other ways?
-What does this make you want to learn more about?
+|Section|What to Do|Materials|
+|:-------|:-------|:-------|
+|Do Now(5 min)|Give students headlines related to topic. Paper based reflection: What do you already know about this topic? How do you feel about this? How does this affect you? *Ex. "Do you think your phone is listening to you? Do you think other people could guess your passwords? Have you ever gotten spam emails or phone calls?"*|Paper do now|
+|Opening (3 min)|Set expectations for Tech in the News work time: **1** Choose one article and read the whole thing **2** Computers open, working the whole time **3** Eyes on your own screen (unless you are asking for/giving help)If you finish early, research articles with the same topic *Ex. "Today we'll be focused on internet privacy. Choose one of the articles that you just read the headline of and answer the questions. Be ready to discuss!"*|Poster paper with Tech in the News work time expectations|
+|Independent Practice(20 min)|Answer the following questions: (alter questions based on topic) **1** What is the article about? **2** What did you choose this article? Why does it interest you? **3** Describe the technology discussed in this article. **4**Could this technology be helpful in other ways? **5** What does this make you want to learn more about?|Computers OR Paper|
+|Group Discussion (12 min)|Options: **1** Have students pair up with students who read the same article and discuss.**2** Have students pair up with students who read a different article and discuss **3** If all students read the same article, discuss as a whole class|Computers OR Paper|
+|Closing / Exit ticket(5 min)|Turn and talk: What did you learned today? How will this change how you feel about/interact with tech?|NA|
 
-Computers
-OR 
-Paper
-
-
-Group Discussion
-(12 min)
-Options:
-Have students pair up with students who read the same article and discuss
-Have students pair up with students who read a different article and discuss
-If all students read the same article, discuss as a whole class
-
-Computers
-OR 
-Paper
-Closing / 
-Exit ticket
-(5 min)
-Turn and talk: What did you learned today? How will this change how you feel about/interact with tech?
-NA
-
-
-Digital Citizenship Lesson Plan
+### Digital Citizenship
+[Digital Citizenship](https://www.commonsense.org/education/digital-citizenship/curriculum) Lesson Plan
 Common Sense Education offers a full digital citizenship curriculum, including all materials and lesson plans.
 
 General Lesson Plan
-Section
-What to Do
-Materials
-Do Now
-(5 min)
-Follow the Common Sense Education lesson plan for the day!
-Paper do now
-Opening
-(3 min)
-Follow the Common Sense Education lesson plan for the day!
-Common Sense Education lesson plan and any listed resources
-Direct Teach
-(7 min) 
-Follow the Common Sense Education lesson plan for the day!
-Common Sense Education lesson plan and any listed resources
-Guided Practice
-(10 min)
-Follow the Common Sense Education lesson plan for the day!
-Common Sense Education lesson plan and any listed resources
-Independent 
-Practice
-(15 min)
-Follow the Common Sense Education lesson plan for the day!
-Common Sense Education lesson plan and any listed resources
-Closing / 
-Exit ticket
-(5 min)
-Follow the Common Sense Education lesson plan for the day!
-Common Sense Education lesson plan and any listed resources
+|Section|What to Do|Materials|
+|:-------|:-------|:-------|
+|Do Now(5 min)|Follow the Common Sense Education lesson plan for the day!|Paper do now|
+|Opening(3 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Direct Teach(7 min) |Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Guided Practice(10 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Independent Practice(15 min)|Follow the Common Sense Education lesson plan for the day!Common Sense Education lesson plan and any listed resources|
+|Closing / Exit ticket(5 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
 
 
 
