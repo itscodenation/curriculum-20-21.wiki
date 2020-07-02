@@ -50,7 +50,6 @@
 |3.4|[Codecademy: Typography](https://www.codecademy.com/courses/learn-css/lessons/css-typography/exercises/typography?action=resume_content_item):Reviews concepts that students have learned (mainly “font-family”) and also teaches new concepts such as “font-weight”|N/A|45X3|
 |3.P|[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0): This is an optional extension activity that can be used if students are not utilizing the Reference Table.|N/A|10|
 |3.P|[Dinner Menu](https://popcode.org/?snapshot=40e41782-3189-4706-9f5a-6cfeb4ffbc23): Use HTML and CSS to create a dinner menu|To be Developed|45|
-
 |3.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45X2|
 |3.R|[Kahoot Unit 2](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.|N/A|15-20|
 |3.R|[Extended HTML and CSS review Kahoot!](https://create.kahoot.it/share/html-css-units-1-3-review/c846db3e-3381-42df-a92e-15bc0754ce7c): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|45|
