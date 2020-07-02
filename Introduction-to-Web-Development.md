@@ -162,7 +162,11 @@ CSS Select By Class Lesson
 |Section|What to Do|Materials|
 |:-------|:-------|:-------|
 |Do Now(5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "Why might you want multiple elements on a page to be styled the same way? Name some similarities between students that are in the same class."*|Paper Do Now|
-|Opening (5 min)|Share and celebrate student progress (leader board, etc.).Set expectations for CodeHS work time: **1.** Computers open, working the whole time.**2.** Eyes on your own screen (unless you are asking for/giving help).**3.** If you get stuck use your resources: reference table, google, ask a friend. *Ex. "This week you've been working with your Code Nation teachers on CSS. Let's review some of the vocabulary that we've learned: CSS selectors, curly bracket, semi-colon, property, value."*|Poster paper with CodeHS work time expectations|
+|Opening (5 min)|Share and celebrate student progress (leader board, etc.).Set expectations for CodeHS work time:
+1. Computers open, working the whole time.
+1. Eyes on your own screen (unless you are asking for/giving help).
+1. If you get stuck use your resources: reference table, google, ask a friend.
+ *Ex. "This week you've been working with your Code Nation teachers on CSS. Let's review some of the vocabulary that we've learned: CSS selectors, curly bracket, semi-colon, property, value."*|Poster paper with CodeHS work time expectations|
 |Independent Practice (30 min)|Log into your CodeHS account and classroom. Review computer expectations.Computer passing routine.Independent work time.|Computers Headphones (?)|
 |Closing / Exit ticket (5 min)| Share and celebrate student progress. *Ex. "Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects? "*|NA|
 
