@@ -104,7 +104,7 @@
 ## Unit 9: Arrays and Loops
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|9.2|[Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e) | Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) Note: Exercises written for forEach but can be modified.| [Simple Drills Solution](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)|45|
+|9.2|[Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e): Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) Note: Exercises written for forEach but can be modified.| [Simple Drills Solution](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)|45|
 
 ----
 
@@ -131,7 +131,7 @@
 |Resource and Description|
 |:-------|
 | [Code Combat](https://codecombat.com/)" CodeCombat is a platform for students to learn computer science while playing through a real game.|
-| [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing)  | In this lesson the students are given type based games that will improve typing skills and speed.|
+| [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing): In this lesson, the students are given type based games that will improve typing skills and speed.|
 | [Lightbot](http://lightbot.com/flash.html): Program Lightbot to light up all of the blue squares!|
 | [Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|
 | [Grasshopper](https://grasshopper.app/): Grasshopper is the coding app for beginners. With fun, quick lessons on your phone, the app teaches adult learners to write real JavaScript.|
