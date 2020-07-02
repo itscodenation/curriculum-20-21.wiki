@@ -37,8 +37,7 @@
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-}|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) | Use Variables, String Concatenation, and .val() to help Carlton build a packing list. |To be developed|5|
-
+|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) | Use Variables, String Concatenation, and .val() to help Carlton build a packing list. |To be developed|5|
 |6.1|[jQuery .text Practice](https://popcode.org/?gist=dcd54514271d1d6f1fc81622c705d386): Using jQuery, change the text so that it is about you when the buttons are clicked|To be developed|5|
 |6.2| [Popcode Lab: jQuery](https://popcode.org/?snapshot=6c859024-6c97-4bd4-bdfc-f6e2ba104e82): You have been asked to create a webpage for a local deli in your neighborhood.|To be Developed|30|
 |6.3|[Colors jQuery .CSS Practice](https://popcode.org/?snapshot=c461914e-a51f-49e0-82d8-822b2bb3ca7b): Using the jQuery .css() action, paint the boxes with the colors in the rainbow.|To be developed|15|
