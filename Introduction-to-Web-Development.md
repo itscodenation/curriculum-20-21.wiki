@@ -10,7 +10,7 @@
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|1.1| [Code HS Getting Started - What is the Web?](https://codehs.com/library/course/1939/module/2817): Students get a high level introduction to the Internet and how it functions, investigate how the Internet has impacted society over time, and set course goals for themselves.|N/A|45X3|
+|1.1| [Code HS: What is the Web?](https://codehs.com/library/course/1939/module/2817): Students get a high level introduction to the Internet and how it functions, investigate how the Internet has impacted society over time, and set course goals for themselves.|N/A|45X3|
 |1.1| [Codecademy](https://www.codecademy.com/learn/welcome-to-codecademy): This section allows students to make small changes to preexisting code so they can get excited about what programming can do|N/A|45|
 |1.2| [Google Classroom Facebook App](https://itscodenation.github.io/google-classroom-facebook/): We know remembering students' names can be tough, especially if you have a large class. This app uses the Google Classroom API to help you learn the names of the students in your classroom.- Written by Xavi Ramirez|N/A|N/A|
 |1.3| [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=b0b290fc-2e3e-45c2-9074-d015780d28b4): Volunteers can use this fun bingo game as a team-building activity. Volunteers should update the questions for their classrooms. You'll split the class into 3 teams and have them answer questions from week 1.|N/A|15-30|
@@ -24,13 +24,13 @@
 |2.1| [Khan Academy: basic Terminology](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro): Whole group to introduction to basic terminology|N/A|3|
 |2.2| [HTML Madlibs](https://popcode.org/?gist=d80474fba512f1125127ace3120834ae): This activity gives students a chance to practice filling in paragraph tags and then creates a fun story.|[HTML Madlibs Solution](https://popcode.org/?snapshot=e8e65a2e-3276-476d-b24d-42d978cd4f18)|15|
 |2.2| [Khan Academy: Intro to HTML](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro):  (13m video + 20m activities)|[N/A|33|
-|2.2| [Popcode Lab](https://popcode.org/?snapshot=c33ecd0f-7c43-4538-9248-400dff17b5b8):Use basic tags to tell us about yourself|To be developed|30|
-|2.3| [Popcode Lab](https://popcode.org/?snapshot=cb1ea284-e50c-4641-b3f4-95debb8c13c3):You have been hired as a web developer by The New York Times. Help build out their HTML|To be developed|30|
-|2.4| [Popcode Lab](https://popcode.org/?snapshot=55438944-d7c8-4501-b85b-8824026d2c40):Create a web of a famous person you look up to.|To be developed|30|
+|2.2| [Popcode Lab](https://popcode.org/?snapshot=c33ecd0f-7c43-4538-9248-400dff17b5b8): Use basic tags to tell us about yourself|To be developed|30|
+|2.3| [Popcode Lab](https://popcode.org/?snapshot=cb1ea284-e50c-4641-b3f4-95debb8c13c3): You have been hired as a web developer by The New York Times. Help build out their HTML|To be developed|30|
+|2.4| [Popcode Lab](https://popcode.org/?snapshot=55438944-d7c8-4501-b85b-8824026d2c40): Create a web of a famous person you look up to.|To be developed|30|
 |2.4| [Khan Academy:More HTML](https://www.khanacademy.org/computing/computer-programming/html-css/html-tags-continued/p/html-links):  14m video + 15m activities)|[N/A|29|
-|2.5| [Popcode Lab](https://popcode.org/?snapshot=bef890e5-0f73-446a-adb4-3cdb38dd871c):Use HTML to answer the question: "What is the impact of technology in the classroom?"|To be developed|30|
+|2.5| [Popcode Lab](https://popcode.org/?snapshot=bef890e5-0f73-446a-adb4-3cdb38dd871c): Use HTML to answer the question: "What is the impact of technology in the classroom?"|To be developed|30|
 |2.R| [Unit 1 Catch-Up](https://docs.google.com/presentation/d/1HJVVGv44_uGyyAg5z2lF5CnhI9igUSv25qgwysqmlio/edit?usp=sharing): Have a student starting late? need to catch them up? This is a great intro or review deck for Unit 1 HTML.|N/A|45|
-|2.R| [Code HS: HTML - Structuring Websites](https://codehs.com/library/course/1939/module/2818): In this unit, students learn about the language behind all websites: HTML. Students learn about several different HTML tags as well as the basic structure of a web page. Students use HTML to develop several of their own creative web pages.|N/A|45X11|
+|2.R| [Code HS: Structuring Websites](https://codehs.com/library/course/1939/module/2818): In this unit, students learn about the language behind all websites: HTML. Students learn about several different HTML tags as well as the basic structure of a web page. Students use HTML to develop several of their own creative web pages.|N/A|45X11|
 |2.R| [Codecademy: Introduction to HTML](https://www.codecademy.com/courses/learn-html/lessons/intro-to-html/exercises/intro):This section aligns closely with what students learn with Code Nation.|N/A|45X3|
 |2.Extension| [Codecademy: Tables](https://www.codecademy.com/courses/learn-html/lessons/tables/exercises/why-tables): This section covers a new HTML element that Code Nation does not cover but can be implemented by students once learned|N/A|45|
 |2.Extension| [Codecademy:HTML Document Standards](https://www.codecademy.com/courses/learn-html/lessons/common-html-elements/exercises/prepare-html): This section covers slightly more advanced coding concepts about HTML structure that Code Nation generally skips over|N/A|45|
