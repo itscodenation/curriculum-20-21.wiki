@@ -28,14 +28,16 @@
 ----
 
 ## Unit 0: Review Unit
-|0.2 |[Variable Kahoot](https://create.kahoot.it/details/02-2-scripted-salesforce-adv-class/5c93cb9e-013a-4da0-ae81-0d002db20d74) | Variable Practice Note: this uses `let` instead of `var`.|
+|Alignment|Resource and Description|Solution|Minutes|
+|:-------|:-------|:-------|:-------|
+|0.2 |[Variable Kahoot](https://create.kahoot.it/details/02-2-scripted-salesforce-adv-class/5c93cb9e-013a-4da0-ae81-0d002db20d74) | Variable Practice Note: this uses `let` instead of `var`.|N/A|20|
 
 ----
 ## Unit 2: Rock, Paper, Scissors
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) | Use Variables, String Concatenation, and .val() to help Carlton build a packing list. |
+}|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) | Use Variables, String Concatenation, and .val() to help Carlton build a packing list. |To be developed|5|
 
 |6.1|[jQuery .text Practice](https://popcode.org/?gist=dcd54514271d1d6f1fc81622c705d386): Using jQuery, change the text so that it is about you when the buttons are clicked|To be developed|5|
 |6.2| [Popcode Lab: jQuery](https://popcode.org/?snapshot=6c859024-6c97-4bd4-bdfc-f6e2ba104e82): You have been asked to create a webpage for a local deli in your neighborhood.|To be Developed|30|
