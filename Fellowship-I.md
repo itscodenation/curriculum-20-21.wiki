@@ -78,7 +78,7 @@
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |3.1||[Calendar Activity](https://popcode.org/?snapshot=dad3634b-caa2-474e-b886-6727f88b7b21): This activity gives students more time to practice calling and working with functions by making a calendar.| [Calendar solution code](https://popcode.org/?snapshot=c1d61613-618a-441d-bb49-dc63a54edd88)|30|
-|3.2|[Complete a Calculator](https://glitch.com/~calculator-practice)|Completing, creating, and calling functions Independent Practice| [Cal Solution](https://glitch.com/~calculator-practice-solution)|20|
+|3.2|[Complete a Calculator](https://glitch.com/~calculator-practice): Completing, creating, and calling functions Independent Practice| [Cal Solution](https://glitch.com/~calculator-practice-solution)|20|
 |3.2|[Variable Function Practice](https://glitch.com/~variable-function-practice): Turn parts of the page different colors Guided Practice. Includes topics like: Variables, Functions, Parameters and Scope |[Solution](https://glitch.com/~variable-function-practice-solution)|20|
 |3.3|[Balloon Popping Game](https://glitch.com/~balloon-practice): Variables and Function Practice for use during a guided practice or independent practice |[Balloon Popping solution code](https://glitch.com/~balloon-practice-solution)|20|
 
@@ -103,7 +103,7 @@
 |:-------|:-------|:-------|:-------|
 |6.1|[API Practice Activity](https://popcode.org/?snapshot=bdbb3e82-d31d-49c8-bb32-4db29a79ccb4): Great way to practice APIs |To Be Developed|15|
 |6.1|[Pokemon API Battleground Extension Activity](https://popcode.org/?snapshot=0fc6fc8c-adc5-43d3-a252-95d16544f4f9): Similar to the Do Now activities, this asks students to make two ajax calls to compare two Pokemon and then write a conditional to determine who would win|To Be Developed|15|
-|6.R|[Curated List of Free APIs](https://github.com/toddmotto/public-apis/blob/145ea881b2b15034d7207f7f7b6a781994fbb574/README.md) | Do students want more practice with APIs? Check out this list.|N/A|15|
+|6.R|[Curated List of Free APIs](https://github.com/toddmotto/public-apis/blob/145ea881b2b15034d7207f7f7b6a781994fbb574/README.md): Do students want more practice with APIs? Check out this list.|N/A|15|
 ----
 
 ## Unit 7: Client Project
