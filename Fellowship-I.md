@@ -37,7 +37,6 @@
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) | Use Variables, String Concatenation, and .val() to help Carlton build a packing list. |To be developed|5|
 |6.1|[jQuery .text Practice](https://popcode.org/?gist=dcd54514271d1d6f1fc81622c705d386): Using jQuery, change the text so that it is about you when the buttons are clicked|To be developed|5|
 |6.2| [Popcode Lab: jQuery](https://popcode.org/?snapshot=6c859024-6c97-4bd4-bdfc-f6e2ba104e82): You have been asked to create a webpage for a local deli in your neighborhood.|To be Developed|30|
 |6.3|[Colors jQuery .CSS Practice](https://popcode.org/?snapshot=c461914e-a51f-49e0-82d8-822b2bb3ca7b): Using the jQuery .css() action, paint the boxes with the colors in the rainbow.|To be developed|15|
@@ -54,17 +53,11 @@
 |6.P|[Mario Mini JQuery Activity](https://popcode.org/?snapshot=d4d0c296-7847-4261-ad5f-c44d51398e4b): Students use jQuery to build a simple Mario game.| [Mario Solution](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)|20|
 |6.P|[Pizzeria Project](https://docs.google.com/presentation/d/1_G7KbZGlX1JZkxnYAt7kKJLHMb2EqStCLn2ctrrsE7c/edit#slide=id.g24adb3ed94_0_1): Using your knowledge of jQuery, you will create an interactive website for a pizzeria.| To be developed|45X2|
 |6.P|[Unit 6 Review Lab: Online Report Card](https://popcode.org/?snapshot=25a852c5-2008-42c3-bb3c-a57c1ad9afd1): Using your knowledge of jQuery, create an Online Report Card.| To be developed|45|
-|6.R|[Interactive jQuery Reference Table](https://popcode.org/?snapshot=65f0080f-9311-4a1a-9e9f-8c5ca1d9feed): This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|N/A|15|
 |7.1|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300): Use your JQuery knowledge to make this profile preview screen work. You'll need to utilize inputs, variables, and event handlers.|To Be Developed|15|
-|7.1|[Mad Libs Variable Practice](https://popcode.org/?snapshot=4cc13922-750d-428d-a727-f22f4bbc2bfc): This Popcode activity allows students to practice assigning values to variables.|To Be Developed|15|
-|7.3|[Calculate the Area Activity](https://popcode.org/?snapshot=2da57873-2632-4fe5-baf1-7bcae4cafb5a): In this activity, students will use variables and operators to calculate the area of different shapes.|To Be Developed|15|
-|7.3|[Variables and Operators Treasure Quest Practice](https://popcode.org/?gist=6007b0026ce0a1a7bae64e148f4e9d09): Build an awesome treasure hunting game using your knowledge of variables and operators! Get the high score by clicking on all of the treasures and none of the bombs!|To Be Developed|15|
 |7.4|[Inputs Calculator](https://popcode.org/?snapshot=fb4d1626-0d3d-48ed-a94f-7b1b0d8b8a9e): Practice input.val() and operators while creating this basic calculator.|To Be Developed|15|
 |7.4|[.val() Review](https://docs.google.com/presentation/d/17gFaCw6jeNCilowu0NyooliHZmIL6Dku8mMs-mQLoD8/edit#slide=id.g7d1c9313df_0_0): If your students struggled with the Unit 7.4 lesson (on retrieving and using a user's input) check out this review lesson|To Be Developed|15|
 |7.4|[Input Drills](https://megknoll.github.io/codenation19/input-drills/): 5 mini assignments that get progressively harder as you go through. Meant to be a repetitive review (so students start with #1 and see how far they can get by end of class|[Input Drill Solution](https://megknoll.github.io/codenation19/input-drills/)|45X2|
 |7.5|[jQuery Fun House](https://docs.google.com/presentation/d/17LMUtvZRFerKEiwlp7etAliCn3-7ZcsxR8sjIGmrZq4/edit#slide=id.g1b32623398_0_0): This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() and .append to complete this project.|To Be Developed|15|
-|7.5|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af): Use jQuery, Variables, String Concatenation, and .val() to help Carlton build a packing list.|To Be Developed|15|
-|7.5|[Popcode Activity](https://popcode.org/?snapshot=498059ab-82bc-4a2f-b0ac-fe6c8acd1999): Use JavaScript to create a program that allows the user to fill in the blanks to create a story |To Be Developed|15|
 |7P|[jQuery Chat App](https://docs.google.com/presentation/d/1I5s91ET7EXU7oI27zJ_zZzbBMZkgg_QLE2cTPY8fvOw/edit#slide=id.g370dacb493_0_15): Students will review jQuery, .val(), and create a chat app.|To Be Developed|90|
 |7P|[Insta App](https://popcode.org/?snapshot=4e55751c-6a5f-4373-bdb5-31ca81b11101): Use JavaScript to build an Instagram app.|To Be Developed|90|
 |2.3|[Cookie Clicker Game](https://popcode.org/?snapshot=7b4eaf93-ea0b-406c-8081-03b978b277c1): Use this cookie clicker game for some practice with event handling and conditionals.|[Cookie Clicker Solution](https://popcode.org/?snapshot=07de1436-feec-448b-8ded-486b92e5629f)|15|
