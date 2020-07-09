@@ -113,6 +113,8 @@
 |SD.1|[Additonal LinkedIn Resources](https://socialimpact.linkedin.com/lifg-resources/linkedin-training-content#nonprofit): LinkedIn has developed free training content and curriculum to support job seekers as well as nonprofits and volunteers who are committed to creating a world with equal access to opportunity.|
 |SD.3|[Front End Developer Resume Samples](https://www.indeed.com/career-advice/resume-samples/engineering-resumes/front-end-developer): The following resume samples and examples will help you write a Front End Developer resume that best highlights your experience and qualifications.|
 |SD.3|[The STAR Method: The Secret to Acing Your Next Job Interview](https://www.themuse.com/advice/star-interview-method): Article describing the STAR method.|
+|SD.4|[Death of a Whiteboard: How to crush any technical interview](https://medium.com/@perrysetgo/death-of-a-whiteboard-how-to-crush-any-technical-interview-2e83a8b2149): Article describing technical interviews and strategies to ace them.|
+
 
 
 
