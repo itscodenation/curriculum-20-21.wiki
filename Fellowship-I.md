@@ -112,6 +112,7 @@
 |SD.1|[How Do I Create a Good LinkedIn Profile?](https://www.linkedin.com/help/linkedin/answer/112133/how-do-i-create-a-good-linkedin-profile-?lang=en): Quick and thorough guidance on creating a strong LinkedIn profile. |
 |SD.1|[Additonal LinkedIn Resources](https://socialimpact.linkedin.com/lifg-resources/linkedin-training-content#nonprofit): LinkedIn has developed free training content and curriculum to support job seekers as well as nonprofits and volunteers who are committed to creating a world with equal access to opportunity.|
 |SD.3|[Front End Developer Resume Samples](https://www.indeed.com/career-advice/resume-samples/engineering-resumes/front-end-developer): The following resume samples and examples will help you write a Front End Developer resume that best highlights your experience and qualifications.|
+|SD.3|[Sample Interview Questions for Interviewers](https://github.com/jmkoni/interview-questions): Stumped on the kind of questions you should ask your interviewer? This list should be able to help you out. |
 |SD.3|[The STAR Method: The Secret to Acing Your Next Job Interview](https://www.themuse.com/advice/star-interview-method): Article describing the STAR method.|
 |SD.4|[The Best Whiteboard Interview Advice I Ever Received](https://hackernoon.com/the-best-whiteboard-interview-advice-i-ever-received-3ebbfa72e4a): Article describing technical interviews and strategies to ace them.|
 
