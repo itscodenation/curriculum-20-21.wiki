@@ -165,7 +165,7 @@
 | [setInterval Lesson](https://docs.google.com/presentation/d/1jWm8e4xggJsYvT_WWwmZa-nqSEJCvH63QGrmsy04h1s/edit#slide=id.gc63b2358e_0_0): Coders will use setInterval to periodically execute functions|
 |[Introduction to Keydown](https://cdn.rawgit.com/jwang1919/a4336cab4f265193be02810734e9cfe9/raw/2718f499deb868f2443589648a8256ac3d7b78f5/index.html): This site lists several exercises and drills about the keydown event. It uses a combination of keydown and conditional statements to make a login page, a dog comparing site and an etch a sketch toy.|
 
-## Non-internet Activities
+## Non-Internet Activities
 
 |Resource and Description|
 |:-------|
@@ -179,8 +179,8 @@
 
 |Resource and Description|
 |:-------|
-| [Code Combat](https://codecombat.com/): CodeCombat is a platform for students to learn computer science while playing through a real game.|
 | [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing): In this lesson, the students are given type based games that will improve typing skills and speed.|
+| [Code Combat](https://codecombat.com/): CodeCombat is a platform for students to learn computer science while playing through a real game.|
 | [Lightbot](http://lightbot.com/flash.html): Program Lightbot to light up all of the blue squares!|
 | [Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|
 | [Grasshopper](https://grasshopper.app/): Grasshopper is the coding app for beginners. With fun, quick lessons on your phone, the app teaches adult learners to write real JavaScript.|
@@ -244,10 +244,10 @@
 
 ----
 
-## External Resources
-Code Nation has compiled a list of resources that you can use to support student learning on days that Code Nation Volunteers and Program Managers are not in the room. We recommend that you choose the resources that fit your classroom and student needs. You can use multiple different resources throughout the year, or just stick with one or two that you find work well. However, regardless of what you plan to teach on your non-Code Nation days, it's important to establish clear and consistent classroom procedures and routines that stay the same every day. This will help your students be most successful because they will know what to expect every day.
+## Recommended Lesson Plan Structures
+Code Nation has compiled the above list of resources to support student learning on days that Code Nation Volunteers and Program Managers are not in the room. We recommend that you choose the resources that fit your classroom and student needs. You can use multiple different resources throughout the year, or just stick with one or two that you find work well. However, regardless of what you plan to teach on your non-Code Nation days, it's important to establish clear and consistent classroom procedures and routines that stay the same every day. This will help your students be most successful because they will know what to expect every day.
 
-We have included several different instructional resources below with guidelines to when they best fit into our curriculum. While many of the types of lessons can be done independently by students, all require additional planning to ensure a successful lesson plan and high student engagement.
+Below, we've outlined recommended lesson plan structures for each of the different platforms or resources included in this guide. While many of the types of lessons can be done independently by students, all require additional planning to ensure a successful lesson plan and high student engagement.
 ### Code HS
 #### [CodeHS](http://codehs.com) Lesson Plan
 CodeHS is a comprehensive online teaching platform that has everything you need to teach computer science at your school, including web-based curriculum, teacher tools, administrator insights, and professional development.
@@ -290,7 +290,7 @@ HTML Basics Lesson
 |Section|What to Do|Materials|
 |:-------|:-------|:-------|
 |Do Now (5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What is a web browser? Name some popular web browsers. What is HTML? How will you use HTML in Code Nation?"*|Paper do now|
-|Opening(3 min)|Set expectations for Khan Academy work time:**1.**Computers open, working the whole time **2.**Eyes on your own screen (unless you are asking for/giving help) **3**If you get stuck use your resources: reference table, google, ask a friend. *Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."|Poster paper with Khan Academy work time expectations|
+|Opening (3 min)|Set expectations for Khan Academy work time:**1.**Computers open, working the whole time **2.**Eyes on your own screen (unless you are asking for/giving help) **3**If you get stuck use your resources: reference table, google, ask a friend. *Ex. "This week you've been working with your Code Nation teachers on HTML. Let's review some of the vocabulary that we've learned: HTML elements, tag, < angle brackets, and closing tag."|Poster paper with Khan Academy work time expectations|
 |Direct Teach (7 min)|Whole class watches a video from the lesson together.*Ex. "Today we are going to watch a video to learn about the web and then we will have a chance to create poems on a webpage!"* |Projector, computer, speakers|
 |Independent Practice(28 min)|[Khan Academy Link](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro)Review computer expectations.Computer passing routine.Independent work time.|Computers and Headphones (?)|
 |Closing / Exit ticket(5 min)|Turn and talk: What is one new skill  you learned today? How will you apply it to your future projects?|NA|
@@ -302,12 +302,12 @@ Computer Science Principles is a full-year AP accredited course. It offers a mul
 General Lesson Plan
 |Section|What to Do|Materials|
 |:-------|:-------|:-------|
-|Do Now(5 min)|Follow the CS Principles lesson plan for the day!|Paper do now|
+|Do Now (5 min)|Follow the CS Principles lesson plan for the day!|Paper do now|
 |Opening(3 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-|Direct Teach(7 min)| Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-|Guided Practice(10 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-|Independent Practice(15 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
-|Closing / Exit ticket(5 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
+|Direct Teach (7 min)| Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
+|Guided Practice (10 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
+|Independent Practice (15 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
+|Closing / Exit ticket (5 min)|Follow the CS Principles lesson plan for the day!|CS Principles lesson plan and any listed resources|
 
 ### Creative Computing Guide
 [Scratch](http://scratched.gse.harvard.edu/guide/) Lesson Plan
@@ -318,11 +318,11 @@ Scratch Unit 0 includes detailed directions on introducing students to Scratch a
 General Lesson Plan 
 |Section|What to Do|Materials|
 |:-------|:-------|:-------|
-|Do Now(5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What are the four parts of the box model? How would you fix this error message in Popcode?"*|Paper do now|
-|Opening(3 min)|Get students excited for the activity of the day!*Ex. Is anyone interested in making animated characters perform actions on their webpage? Today we are going to learn how to make the Scratch cat do something surprising! Check out mine...I taught him to do the Macarena!"*|ScratchEd lesson plan and any listed resources|
-|Direct Teach(7 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!|ScratchEd lesson plan and any listed resources|
-|Independent Practice(15 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!|Computers|
-|Closing / Exit ticket(5 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!*Ex. "What did you figure out? What do you want to know more about?"*|ScratchEd lesson plan and any listed resources|
+|Do Now (5 min)|Paper based reflection question based on the lesson or recently covered topics. *Ex. "What are the four parts of the box model? How would you fix this error message in Popcode?"*|Paper do now|
+|Opening (3 min)|Get students excited for the activity of the day!*Ex. Is anyone interested in making animated characters perform actions on their webpage? Today we are going to learn how to make the Scratch cat do something surprising! Check out mine...I taught him to do the Macarena!"*|ScratchEd lesson plan and any listed resources|
+|Direct Teach (7 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!|ScratchEd lesson plan and any listed resources|
+|Independent Practice (15 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!|Computers|
+|Closing / Exit ticket (5 min)|Follow the ScratchEd Creative Computing Guide lesson plan for the day!*Ex. "What did you figure out? What do you want to know more about?"*|ScratchEd lesson plan and any listed resources|
 
 ### Tech in the News
 Tech in the News Lesson Plan
@@ -331,11 +331,11 @@ It's important for students to be aware of what's happening in the tech industry
 Privacy (or not) Lesson
 |Section|What to Do|Materials|
 |:-------|:-------|:-------|
-|Do Now(5 min)|Give students headlines related to topic. Paper based reflection: What do you already know about this topic? How do you feel about this? How does this affect you? *Ex. "Do you think your phone is listening to you? Do you think other people could guess your passwords? Have you ever gotten spam emails or phone calls?"*|Paper do now|
+|Do Now (5 min)|Give students headlines related to topic. Paper based reflection: What do you already know about this topic? How do you feel about this? How does this affect you? *Ex. "Do you think your phone is listening to you? Do you think other people could guess your passwords? Have you ever gotten spam emails or phone calls?"*|Paper do now|
 |Opening (3 min)|Set expectations for Tech in the News work time: **1** Choose one article and read the whole thing **2** Computers open, working the whole time **3** Eyes on your own screen (unless you are asking for/giving help)If you finish early, research articles with the same topic *Ex. "Today we'll be focused on internet privacy. Choose one of the articles that you just read the headline of and answer the questions. Be ready to discuss!"*|Poster paper with Tech in the News work time expectations|
 |Independent Practice(20 min)|Answer the following questions: (alter questions based on topic) **1** What is the article about? **2** What did you choose this article? Why does it interest you? **3** Describe the technology discussed in this article. **4**Could this technology be helpful in other ways? **5** What does this make you want to learn more about?|Computers OR Paper|
 |Group Discussion (12 min)|Options: **1** Have students pair up with students who read the same article and discuss.**2** Have students pair up with students who read a different article and discuss **3** If all students read the same article, discuss as a whole class|Computers OR Paper|
-|Closing / Exit ticket(5 min)|Turn and talk: What did you learned today? How will this change how you feel about/interact with tech?|NA|
+|Closing / Exit ticket (5 min)|Turn and talk: What did you learned today? How will this change how you feel about/interact with tech?|NA|
 
 ### Digital Citizenship
 [Digital Citizenship](https://www.commonsense.org/education/digital-citizenship/curriculum) Lesson Plan
@@ -344,12 +344,12 @@ Common Sense Education offers a full digital citizenship curriculum, including a
 General Lesson Plan
 |Section|What to Do|Materials|
 |:-------|:-------|:-------|
-|Do Now(5 min)|Follow the Common Sense Education lesson plan for the day!|Paper do now|
-|Opening(3 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
-|Direct Teach(7 min) |Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
-|Guided Practice(10 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
-|Independent Practice(15 min)|Follow the Common Sense Education lesson plan for the day!Common Sense Education lesson plan and any listed resources|
-|Closing / Exit ticket(5 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Do Now (5 min)|Follow the Common Sense Education lesson plan for the day!|Paper do now|
+|Opening (3 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Direct Teach (7 min) |Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Guided Practice (10 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Independent Practice (15 min)|Follow the Common Sense Education lesson plan for the day!Common Sense Education lesson plan and any listed resources|
+|Closing / Exit ticket (5 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
 
 
 
