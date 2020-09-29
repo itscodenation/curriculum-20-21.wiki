@@ -196,6 +196,7 @@
 | [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)|
 | [Field Trip (Pre and Post)](https://docs.google.com/presentation/d/1FboqRPul2SI5qQ9Yt6nwNmkpOz1LCPlXWK1Tw6bJ2xY/edit?usp=sharing): Use these 10-15 minute activities before and after your field trip to make sure students are prepared for the trip and leave a good impression.|
 | [Field Trip Shark Tank Activity](https://docs.google.com/presentation/d/1Fb8VNED_kIR5PC5qnsMDDJp-VqxIIabrqhCxNFiBJe8/edit#slide=id.g44f806dbe7_0_119):  Need a fun activity for a Field Trip? Check out this activity based on the hit show, Shark Tank!|
+| [Whiteboard video playlist](https://www.youtube.com/watch?v=KQzaf57U9rQ&list=PLA2Mf-NKtBV3AqhpX_WZRldJCcDUlycNN&index=2): Whiteboard animation videos to summarize basic concepts by Code Nation volunteer Stephen Woo|
 ----
 ## Digital Citizenship
 |Resource and Description|Theme|Minutes|
