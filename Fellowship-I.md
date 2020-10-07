@@ -115,6 +115,8 @@
 |SD.3|[Sample Interview Questions for Interviewers](https://github.com/jmkoni/interview-questions): Stumped on the kind of questions you should ask your interviewer? This list should be able to help you out. |
 |SD.3|[The STAR Method: The Secret to Acing Your Next Job Interview](https://www.themuse.com/advice/star-interview-method): Article describing the STAR method.|
 |SD.4|[The Best Whiteboard Interview Advice I Ever Received](https://hackernoon.com/the-best-whiteboard-interview-advice-i-ever-received-3ebbfa72e4a): Article describing technical interviews and strategies to ace them.|
+|SD.4|[A Starter Guide to Networking for Introverts](https://www.jopwell.com/thewell/posts/a-starter-guide-to-networking-for-introverts?utm_medium=email&utm_campaign=weekly_well_6_plus_10_07_20&utm_source=Jopwell+Candidate+List&utm_campaign=2783e71ca6-Weekly+Well+-+6%2B+-+10%2F07%2F20&utm_medium=email&utm_term=0_ed426c313b-2783e71ca6-261680629): A Starter Guide to Networking for Introverts.|
+
 
 
 
