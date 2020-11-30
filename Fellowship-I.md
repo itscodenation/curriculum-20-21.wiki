@@ -31,6 +31,7 @@
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |0.2 |[Variable Kahoot](https://create.kahoot.it/details/02-2-scripted-salesforce-adv-class/5c93cb9e-013a-4da0-ae81-0d002db20d74) | Variable Practice Note: this uses `let` instead of `var`.|N/A|20|
+|00.3R |[Review Unit Review Lesson](https://docs.google.com/presentation/d/1NG7JKTtoPhsQIQHbeH8FjQmXd0ObguqqlIKdJFN4B_k/edit#slide=id.g54bf5b5420_0_210) | Complete all mini projects in the review unit, and update their professional portfolios!|N/A|120|
 
 ----
 ## Unit 2: Rock, Paper, Scissors
