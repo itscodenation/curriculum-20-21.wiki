@@ -4,7 +4,7 @@
 
 |Resource and Description|
 |:-------|
-|[Fellowship Course Reference Table](https://docs.google.com/document/d/1-EBT6UFUb2tX_NQGRf6XnQYJ_DEQJnnvgKCS0MU5DzQ/edit?usp=sharing): Code Nation's easy-to-use Reference Table is designed to help students find answers to their questions quickly during assignments or projects.|
+|[Fellowship Course Reference Table](https://docs.google.com/document/d/1qrY2OC-6S04oOXZlYmXja7lmKBmdApR-HXJkhfd67e8/edit): Code Nation's easy-to-use Reference Table is designed to help students find answers to their questions quickly during assignments or projects.|
 
 ## Unit 1: Portfolio
 
