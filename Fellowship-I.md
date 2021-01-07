@@ -165,6 +165,7 @@
 |:-------|
 | [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)|
 |[Designing in Tech](https://www.slideshare.net/NickVolpe/designing-in-tech): For students interested in design: A crash course in UI, UX, and the design of digital products.|
+| [Debugging with Console.log](https://docs.google.com/presentation/d/1D0ewZgq5aEBegGfylNijvZHT5bB_4RADXRC6AZ3pKmM/edit#slide=id.g606872ff26_0_15):Coders use console.log() to debug code. by Code Nation volunteer Asheeh Laroia|
 
 ----
 ## Digital Citizenship
